@@ -40,6 +40,115 @@
   ],
   "releases": [
     {
+      "title": "Space Road",
+      "artist": "Rich'Art",
+      "cover": "Road.webp",
+      "audio": "SpaceExtract.mp3",
+      "date": "2026-11-20",
+      "duration": "59:31",
+      "label": "Messe Basse Production",
+      "labelLink": "https://messe-basse-production.com/",
+      "showOnMainPage": true,
+      "links": [
+        {
+          "type": "spotify",
+          "url": "https://open.spotify.com/album/24RlaWTXeH9Dj79Bl8MiEd"
+        }, {
+          "type": "apple",
+          "url": "https://music.apple.com/fr/album/space-road/6830182917"
+        }, {
+          "type": "amazon",
+          "url": "https://music.amazon.fr/albums/B0HQ511P95"
+        }, {
+          "type": "deezer",
+          "url": "https://www.deezer.com/us/album/1136839601"
+        }, {
+          "type": "youtube",
+          "url": "https://www.youtube.com/watch?v=ko9TzN1uaRs&list=PLJ1o_hJ0Flxg"
+        }, {
+          "type": "bandcamp",
+          "url": "https://rich-art.bandcamp.com/album/space-road"
+        }
+      ],
+      "moreLinks": [
+        {
+          "type": "tidal",
+          "url": "https://tidal.com/album/575321754"
+        }, {
+          "type": "genius",
+          "url": ""
+        }, {
+          "type": "discogs",
+          "url": "https://www.discogs.com/release/39122349"
+        }, {
+          "type": "musicbrainz",
+          "url": "https://musicbrainz.org/release/42e86536-eae0-4373-af11-5b86a7ed3e2f"
+        }
+      ],
+      "tracks": [
+        {
+          "title": "The Race",
+          "duration": "6:10",
+          "composer": "Rich'Art",
+          "author": ""
+        }, {
+          "title": "Hard Worker",
+          "duration": "5:28",
+          "composer": "Rich'Art",
+          "author": ""
+        }, {
+          "title": "Life Is A Gift",
+          "duration": "5:29",
+          "composer": "Rich'Art",
+          "author": ""
+        }, {
+          "title": "Love Is Everywhere",
+          "duration": "3:26",
+          "composer": "Rich'Art",
+          "author": ""
+        }, {
+          "title": "Planet Rock",
+          "duration": "3:59",
+          "composer": "Rich'Art",
+          "author": ""
+        }, {
+          "title": "Peace In The Universe",
+          "duration": "6:39",
+          "composer": "Rich'Art",
+          "author": ""
+        }, {
+          "title": "Tres Hombres From Texas",
+          "duration": "4:02",
+          "composer": "Rich'Art",
+          "author": ""
+        }, {
+          "title": "Asia",
+          "duration": "4:30",
+          "composer": "Rich'Art",
+          "author": ""
+        }, {
+          "title": "Hip Hop On The Moon",
+          "duration": "5:27",
+          "composer": "Rich'Art",
+          "author": ""
+        }, {
+          "title": "Big Band Blues",
+          "duration": "3:27",
+          "composer": "Rich'Art",
+          "author": ""
+        }, {
+          "title": "Rock The Groove",
+          "duration": "4:16",
+          "composer": "Rich'Art",
+          "author": ""
+        }, {
+          "title": "Space Road",
+          "duration": "6:32",
+          "composer": "Rich'Art",
+          "author": ""
+        }
+      ]
+    }, {
       "title": "Rock The Groove",
       "artist": "Rich'Art",
       "cover": "Groove.webp",
