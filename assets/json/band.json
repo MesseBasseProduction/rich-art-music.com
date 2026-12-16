@@ -2055,6 +2055,14 @@
   "medias": [],
   "links": [
     {
+      "type": "youtube",
+      "name": "YouTube",
+      "url": "https://www.youtube.com/@rich-art-music"
+    }, {
+      "type": "facebook",
+      "name": "Facebook",
+      "url": "https://www.facebook.com/rich.art.music.off/"
+    }, {
       "type": "spotify",
       "name": "Spotify",
       "url": "https://open.spotify.com/artist/2VXxfl9gjvDVDCgxiM3nm0"
@@ -2070,6 +2078,10 @@
       "type": "amazon",
       "name": "Amazon Music",
       "url": "https://music.amazon.fr/artists/B0H2FDRJ5D/"
+    }, {
+      "type": "qobuz",
+      "name": "Qobuz",
+      "url": "https://www.qobuz.com/us-en/interpreter/richart-2/33373980"
     }, {
       "type": "tidal",
       "name": "Tidal",
