@@ -1,24 +1,46 @@
 {
+  "type": "fallback-data",
   "name": "Rich'Art",
+  "picture": [
+    {
+      "credit": "",
+      "image": {
+        "formats": {
+          "large": {
+            "url": "assets/img/artists/Band.webp"
+          }
+        }
+      }
+    }
+  ],
   "bio": {
-    "fr": "Artiste auteur-compositeur-interprète et multi-instrumentiste, Rich'Art développe depuis de nombreuses années un univers musical riche et éclectique, nourri par une passion profonde pour la création et la scène.<br><br>Musicien expérimenté, il consacre sa carrière à explorer, fusionner et faire dialoguer différents styles musicaux, construisant au fil du temps une identité artistique singulière et ouverte sur le monde.<br><br>Au cours de son riche parcours, il a fondé et dirigé de nombreux groupes aux influences variées, naviguant avec aisance entre le rock, le jazz, le funk, les musiques du monde. Cette diversité musicale témoigne de sa curiosité artistique et de sa capacité à réunir des musiciens autour de projets authentiques et créatifs.<br><br>À travers ses enregistrements et concerts, Rich'Art met son talent au service de compositions originales et propose une musique vivante, sincère et généreuse, portée par l'improvisation, le partage et l'émotion.",
-    "de": "Als Singer-Songwriter, Interpret und Multiinstrumentalist entwickelt Rich'Art seit vielen Jahren ein reichhaltiges und vielseitiges musikalisches Universum, das von einer tiefen Leidenschaft für Kreativität und die Bühne geprägt ist.<br><br>Als erfahrener Musiker widmet er seine Karriere der Erforschung, Verschmelzung und Verbindung unterschiedlicher Musikstile und hat im Laufe der Zeit eine einzigartige künstlerische Identität aufgebaut, die zugleich unverwechselbar und weltoffen ist.<br><br>Im Verlauf seiner vielseitigen Laufbahn gründete und leitete er zahlreiche Bands mit unterschiedlichen Einflüssen und bewegte sich dabei mühelos zwischen Rock, Jazz, Funk und Weltmusik. Diese musikalische Vielfalt zeugt von seiner künstlerischen Neugier und seiner Fähigkeit, Musiker für authentische und kreative Projekte zusammenzubringen.<br><br>Mit seinen Aufnahmen und Konzerten stellt Rich'Art sein Talent in den Dienst eigener Kompositionen und bietet eine lebendige, ehrliche und großzügige Musik, die von Improvisation, Austausch und Emotion getragen wird.",
-    "en": "Singer-songwriter, performer, and multi-instrumentalist, Rich'Art has spent many years developing a rich and eclectic musical universe, driven by a deep passion for creativity and live performance.<br><br>An experienced musician, he has dedicated his career to exploring, blending, and connecting different musical styles, gradually building a unique artistic identity that is both distinctive and open to the world.<br><br>Throughout his extensive career, he has founded and led numerous bands with diverse influences, moving effortlessly between rock, jazz, funk, and world music. This musical diversity reflects his artistic curiosity and his ability to bring musicians together around authentic and creative projects.<br><br>Through his recordings and live performances, Rich'Art puts his talent at the service of original compositions, offering music that is vibrant, sincere, and generous, driven by improvisation, sharing, and emotion.",
-    "es": "Cantautor, intérprete y multiinstrumentista, Rich'Art lleva muchos años desarrollando un universo musical rico y ecléctico, impulsado por una profunda pasión por la creación y los escenarios.<br><br>Músico experimentado, ha dedicado su carrera a explorar, fusionar y conectar distintos estilos musicales, construyendo con el tiempo una identidad artística única y abierta al mundo.<br><br>A lo largo de su extensa trayectoria, ha fundado y dirigido numerosos grupos de influencias diversas, moviéndose con soltura entre el rock, el jazz, el funk y las músicas del mundo. Esta diversidad musical refleja su curiosidad artística y su capacidad para reunir a músicos en torno a proyectos auténticos y creativos.<br><br>A través de sus grabaciones y conciertos, Rich'Art pone su talento al servicio de composiciones originales y ofrece una música viva, sincera y generosa, impulsada por la improvisación, el intercambio y la emoción.",
-    "it": "Cantautore, interprete e polistrumentista, Rich'Art sviluppa da molti anni un universo musicale ricco ed eclettico, alimentato da una profonda passione per la creazione artistica e per il palcoscenico.<br><br>Musicista esperto, ha dedicato la propria carriera all'esplorazione, alla fusione e al dialogo tra diversi stili musicali, costruendo nel tempo un'identità artistica unica, originale e aperta al mondo.<br><br>Nel corso del suo ricco percorso artistico, ha fondato e diretto numerosi gruppi dalle influenze variegate, muovendosi con naturalezza tra rock, jazz, funk e musiche del mondo. Questa diversità musicale testimonia la sua curiosità artistica e la sua capacità di riunire musicisti attorno a progetti autentici e creativi.<br><br>Attraverso le sue registrazioni e i suoi concerti, Rich'Art mette il proprio talento al servizio di composizioni originali, proponendo una musica viva, sincera e generosa, caratterizzata dall'improvvisazione, dalla condivisione e dall'emozione."
+    "de": "<p>Als Singer-Songwriter, Interpret und Multiinstrumentalist entwickelt Rich'Art seit vielen Jahren ein reichhaltiges und vielseitiges musikalisches Universum, das von einer tiefen Leidenschaft für Kreativität und die Bühne geprägt ist.</p><p>Als erfahrener Musiker widmet er seine Karriere der Erforschung, Verschmelzung und Verbindung unterschiedlicher Musikstile und hat im Laufe der Zeit eine einzigartige künstlerische Identität aufgebaut, die zugleich unverwechselbar und weltoffen ist.</p><p>Im Verlauf seiner vielseitigen Laufbahn gründete und leitete er zahlreiche Bands mit unterschiedlichen Einflüssen und bewegte sich dabei mühelos zwischen Rock, Jazz, Funk und Weltmusik. Diese musikalische Vielfalt zeugt von seiner künstlerischen Neugier und seiner Fähigkeit, Musiker für authentische und kreative Projekte zusammenzubringen.</p><p>Mit seinen Aufnahmen und Konzerten stellt Rich'Art sein Talent in den Dienst eigener Kompositionen und bietet eine lebendige, ehrliche und großzügige Musik, die von Improvisation, Austausch und Emotion getragen wird.</p>",
+    "en": "<p>Singer-songwriter, performer, and multi-instrumentalist, Rich'Art has spent many years developing a rich and eclectic musical universe, driven by a deep passion for creativity and live performance.</p><p>An experienced musician, he has dedicated his career to exploring, blending, and connecting different musical styles, gradually building a unique artistic identity that is both distinctive and open to the world.</p><p>Throughout his extensive career, he has founded and led numerous bands with diverse influences, moving effortlessly between rock, jazz, funk, and world music. This musical diversity reflects his artistic curiosity and his ability to bring musicians together around authentic and creative projects.</p><p>Through his recordings and live performances, Rich'Art puts his talent at the service of original compositions, offering music that is vibrant, sincere, and generous, driven by improvisation, sharing, and emotion.</p>",
+    "es": "<p>Cantautor, intérprete y multiinstrumentista, Rich'Art lleva muchos años desarrollando un universo musical rico y ecléctico, impulsado por una profunda pasión por la creación y los escenarios.</p><p>Músico experimentado, ha dedicado su carrera a explorar, fusionar y conectar distintos estilos musicales, construyendo con el tiempo una identidad artística única y abierta al mundo.</p><p>A lo largo de su extensa trayectoria, ha fundado y dirigido numerosos grupos de influencias diversas, moviéndose con soltura entre el rock, el jazz, el funk y las músicas del mundo. Esta diversidad musical refleja su curiosidad artística y su capacidad para reunir a músicos en torno a proyectos auténticos y creativos.</p><p>A través de sus grabaciones y conciertos, Rich'Art pone su talento al servicio de composiciones originales y ofrece una música viva, sincera y generosa, impulsada por la improvisación, el intercambio y la emoción.</p>",
+    "fr": "<p>Artiste auteur-compositeur-interprète et multi-instrumentiste, Rich'Art développe depuis de nombreuses années un univers musical riche et éclectique, nourri par une passion profonde pour la création et la scène.</p><p>Musicien expérimenté, il consacre sa carrière à explorer, fusionner et faire dialoguer différents styles musicaux, construisant au fil du temps une identité artistique singulière et ouverte sur le monde.</p><p>Au cours de son riche parcours, il a fondé et dirigé de nombreux groupes aux influences variées, naviguant avec aisance entre le rock, le jazz, le funk, les musiques du monde. Cette diversité musicale témoigne de sa curiosité artistique et de sa capacité à réunir des musiciens autour de projets authentiques et créatifs.</p><p>À travers ses enregistrements et concerts, Rich'Art met son talent au service de compositions originales et propose une musique vivante, sincère et généreuse, portée par l'improvisation, le partage et l'émotion.</p>",
+    "it": "<p>Cantautore, interprete e polistrumentista, Rich'Art sviluppa da molti anni un universo musicale ricco ed eclettico, alimentato da una profonda passione per la creazione artistica e per il palcoscenico.</p><p>Musicista esperto, ha dedicato la propria carriera all'esplorazione, alla fusione e al dialogo tra diversi stili musicali, costruendo nel tempo un'identità artistica unica, originale e aperta al mondo.</p><p>Nel corso del suo ricco percorso artistico, ha fondato e diretto numerosi gruppi dalle influenze variegate, muovendosi con naturalezza tra rock, jazz, funk e musiche del mondo. Questa diversità musicale testimonia la sua curiosità artistica e la sua capacità di riunire musicisti attorno a progetti autentici e creativi.</p><p>Attraverso le sue registrazioni e i suoi concerti, Rich'Art mette il proprio talento al servizio di composizioni originali, proponendo una musica viva, sincera e generosa, caratterizzata dall'improvvisazione, dalla condivisione e dall'emozione.</p>",
+    "pt": "<p>Artista, autor, compositor, intérprete e multi-instrumentista, Rich'Art desenvolve há muitos anos um universo musical rico e eclético, alimentado por uma profunda paixão pela criação artística e pelo palco.</p><p>Músico experiente, dedica a sua carreira à exploração, fusão e diálogo entre diferentes estilos musicais, construindo, ao longo do tempo, uma identidade artística singular e aberta ao mundo.</p><p>Ao longo do seu percurso, fundou e dirigiu inúmeras bandas com influências variadas, transitando com naturalidade entre o rock, o jazz, o funk e as músicas do mundo. Esta diversidade musical reflete a sua curiosidade artística e a sua capacidade de reunir músicos em torno de projetos autênticos e criativos.</p><p>Através das suas gravações e dos seus concertos, Rich'Art coloca o seu talento ao serviço de composições originais, apresentando uma música viva, sincera e generosa, marcada pela improvisação, pela partilha e pela emoção.</p>"
   },
-  "bandPicture": "Band.webp",
   "members": [
     {
-      "fullName": "Richard Braun",
-      "picture": "Richard.webp",
-      "pictureCredit": "Arthur Beaulieu",
+      "name": "Richard Braun",
+      "picture": {
+        "credit": "Arthur Beaulieu",
+        "image": {
+          "formats": {
+            "medium": {
+              "url": "assets/img/artists/Richard.webp"
+            }
+          }
+        }
+      },
       "bio": {
-        "fr": "Artiste auteur-compositeur-interprète et multi-instrumentiste, Rich'Art développe depuis de nombreuses années un univers musical riche et éclectique, nourri par une passion profonde pour la création et la scène.<br><br>Musicien expérimenté, il consacre sa carrière à explorer, fusionner et faire dialoguer différents styles musicaux, construisant au fil du temps une identité artistique singulière et ouverte sur le monde.<br><br>Au cours de son riche parcours, il a fondé et dirigé de nombreux groupes aux influences variées, naviguant avec aisance entre le rock, le jazz, le funk, les musiques du monde. Cette diversité musicale témoigne de sa curiosité artistique et de sa capacité à réunir des musiciens autour de projets authentiques et créatifs.<br><br>À travers ses enregistrements et concerts, Rich'Art met son talent au service de compositions originales et propose une musique vivante, sincère et généreuse, portée par l'improvisation, le partage et l'émotion.",
-        "de": "Als Singer-Songwriter, Interpret und Multiinstrumentalist entwickelt Rich'Art seit vielen Jahren ein reichhaltiges und vielseitiges musikalisches Universum, das von einer tiefen Leidenschaft für Kreativität und die Bühne geprägt ist.<br><br>Als erfahrener Musiker widmet er seine Karriere der Erforschung, Verschmelzung und Verbindung unterschiedlicher Musikstile und hat im Laufe der Zeit eine einzigartige künstlerische Identität aufgebaut, die zugleich unverwechselbar und weltoffen ist.<br><br>Im Verlauf seiner vielseitigen Laufbahn gründete und leitete er zahlreiche Bands mit unterschiedlichen Einflüssen und bewegte sich dabei mühelos zwischen Rock, Jazz, Funk und Weltmusik. Diese musikalische Vielfalt zeugt von seiner künstlerischen Neugier und seiner Fähigkeit, Musiker für authentische und kreative Projekte zusammenzubringen.<br><br>Mit seinen Aufnahmen und Konzerten stellt Rich'Art sein Talent in den Dienst eigener Kompositionen und bietet eine lebendige, ehrliche und großzügige Musik, die von Improvisation, Austausch und Emotion getragen wird.",
-        "en": "Singer-songwriter, performer, and multi-instrumentalist, Rich'Art has spent many years developing a rich and eclectic musical universe, driven by a deep passion for creativity and live performance.<br><br>An experienced musician, he has dedicated his career to exploring, blending, and connecting different musical styles, gradually building a unique artistic identity that is both distinctive and open to the world.<br><br>Throughout his extensive career, he has founded and led numerous bands with diverse influences, moving effortlessly between rock, jazz, funk, and world music. This musical diversity reflects his artistic curiosity and his ability to bring musicians together around authentic and creative projects.<br><br>Through his recordings and live performances, Rich'Art puts his talent at the service of original compositions, offering music that is vibrant, sincere, and generous, driven by improvisation, sharing, and emotion.",
-        "es": "Cantautor, intérprete y multiinstrumentista, Rich'Art lleva muchos años desarrollando un universo musical rico y ecléctico, impulsado por una profunda pasión por la creación y los escenarios.<br><br>Músico experimentado, ha dedicado su carrera a explorar, fusionar y conectar distintos estilos musicales, construyendo con el tiempo una identidad artística única y abierta al mundo.<br><br>A lo largo de su extensa trayectoria, ha fundado y dirigido numerosos grupos de influencias diversas, moviéndose con soltura entre el rock, el jazz, el funk y las músicas del mundo. Esta diversidad musical refleja su curiosidad artística y su capacidad para reunir a músicos en torno a proyectos auténticos y creativos.<br><br>A través de sus grabaciones y conciertos, Rich'Art pone su talento al servicio de composiciones originales y ofrece una música viva, sincera y generosa, impulsada por la improvisación, el intercambio y la emoción.",
-        "it": "Cantautore, interprete e polistrumentista, Rich'Art sviluppa da molti anni un universo musicale ricco ed eclettico, alimentato da una profonda passione per la creazione artistica e per il palcoscenico.<br><br>Musicista esperto, ha dedicato la propria carriera all'esplorazione, alla fusione e al dialogo tra diversi stili musicali, costruendo nel tempo un'identità artistica unica, originale e aperta al mondo.<br><br>Nel corso del suo ricco percorso artistico, ha fondato e diretto numerosi gruppi dalle influenze variegate, muovendosi con naturalezza tra rock, jazz, funk e musiche del mondo. Questa diversità musicale testimonia la sua curiosità artistica e la sua capacità di riunire musicisti attorno a progetti autentici e creativi.<br><br>Attraverso le sue registrazioni e i suoi concerti, Rich'Art mette il proprio talento al servizio di composizioni originali, proponendo una musica viva, sincera e generosa, caratterizzata dall'improvvisazione, dalla condivisione e dall'emozione."
+        "de": "<p>Als Singer-Songwriter, Interpret und Multiinstrumentalist entwickelt Rich'Art seit vielen Jahren ein reichhaltiges und vielseitiges musikalisches Universum, das von einer tiefen Leidenschaft für Kreativität und die Bühne geprägt ist.</p><p>Als erfahrener Musiker widmet er seine Karriere der Erforschung, Verschmelzung und Verbindung unterschiedlicher Musikstile und hat im Laufe der Zeit eine einzigartige künstlerische Identität aufgebaut, die zugleich unverwechselbar und weltoffen ist.</p><p>Im Verlauf seiner vielseitigen Laufbahn gründete und leitete er zahlreiche Bands mit unterschiedlichen Einflüssen und bewegte sich dabei mühelos zwischen Rock, Jazz, Funk und Weltmusik. Diese musikalische Vielfalt zeugt von seiner künstlerischen Neugier und seiner Fähigkeit, Musiker für authentische und kreative Projekte zusammenzubringen.</p><p>Mit seinen Aufnahmen und Konzerten stellt Rich'Art sein Talent in den Dienst eigener Kompositionen und bietet eine lebendige, ehrliche und großzügige Musik, die von Improvisation, Austausch und Emotion getragen wird.</p>",
+        "en": "<p>Singer-songwriter, performer, and multi-instrumentalist, Rich'Art has spent many years developing a rich and eclectic musical universe, driven by a deep passion for creativity and live performance.</p><p>An experienced musician, he has dedicated his career to exploring, blending, and connecting different musical styles, gradually building a unique artistic identity that is both distinctive and open to the world.</p><p>Throughout his extensive career, he has founded and led numerous bands with diverse influences, moving effortlessly between rock, jazz, funk, and world music. This musical diversity reflects his artistic curiosity and his ability to bring musicians together around authentic and creative projects.</p><p>Through his recordings and live performances, Rich'Art puts his talent at the service of original compositions, offering music that is vibrant, sincere, and generous, driven by improvisation, sharing, and emotion.</p>",
+        "es": "<p>Cantautor, intérprete y multiinstrumentista, Rich'Art lleva muchos años desarrollando un universo musical rico y ecléctico, impulsado por una profunda pasión por la creación y los escenarios.</p><p>Músico experimentado, ha dedicado su carrera a explorar, fusionar y conectar distintos estilos musicales, construyendo con el tiempo una identidad artística única y abierta al mundo.</p><p>A lo largo de su extensa trayectoria, ha fundado y dirigido numerosos grupos de influencias diversas, moviéndose con soltura entre el rock, el jazz, el funk y las músicas del mundo. Esta diversidad musical refleja su curiosidad artística y su capacidad para reunir a músicos en torno a proyectos auténticos y creativos.</p><p>A través de sus grabaciones y conciertos, Rich'Art pone su talento al servicio de composiciones originales y ofrece una música viva, sincera y generosa, impulsada por la improvisación, el intercambio y la emoción.</p>",
+        "fr": "<p>Artiste auteur-compositeur-interprète et multi-instrumentiste, Rich'Art développe depuis de nombreuses années un univers musical riche et éclectique, nourri par une passion profonde pour la création et la scène.</p><p>Musicien expérimenté, il consacre sa carrière à explorer, fusionner et faire dialoguer différents styles musicaux, construisant au fil du temps une identité artistique singulière et ouverte sur le monde.</p><p>Au cours de son riche parcours, il a fondé et dirigé de nombreux groupes aux influences variées, naviguant avec aisance entre le rock, le jazz, le funk, les musiques du monde. Cette diversité musicale témoigne de sa curiosité artistique et de sa capacité à réunir des musiciens autour de projets authentiques et créatifs.</p><p>À travers ses enregistrements et concerts, Rich'Art met son talent au service de compositions originales et propose une musique vivante, sincère et généreuse, portée par l'improvisation, le partage et l'émotion.</p>",
+        "it": "<p>Cantautore, interprete e polistrumentista, Rich'Art sviluppa da molti anni un universo musicale ricco ed eclettico, alimentato da una profonda passione per la creazione artistica e per il palcoscenico.</p><p>Musicista esperto, ha dedicato la propria carriera all'esplorazione, alla fusione e al dialogo tra diversi stili musicali, costruendo nel tempo un'identità artistica unica, originale e aperta al mondo.</p><p>Nel corso del suo ricco percorso artistico, ha fondato e diretto numerosi gruppi dalle influenze variegate, muovendosi con naturalezza tra rock, jazz, funk e musiche del mondo. Questa diversità musicale testimonia la sua curiosità artistica e la sua capacità di riunire musicisti attorno a progetti autentici e creativi.</p><p>Attraverso le sue registrazioni e i suoi concerti, Rich'Art mette il proprio talento al servizio di composizioni originali, proponendo una musica viva, sincera e generosa, caratterizzata dall'improvvisazione, dalla condivisione e dall'emozione.</p>",
+        "pt": "<p>Artista, autor, compositor, intérprete e multi-instrumentista, Rich'Art desenvolve há muitos anos um universo musical rico e eclético, alimentado por uma profunda paixão pela criação artística e pelo palco.</p><p>Músico experiente, dedica a sua carreira à exploração, fusão e diálogo entre diferentes estilos musicais, construindo, ao longo do tempo, uma identidade artística singular e aberta ao mundo.</p><p>Ao longo do seu percurso, fundou e dirigiu inúmeras bandas com influências variadas, transitando com naturalidade entre o rock, o jazz, o funk e as músicas do mundo. Esta diversidade musical reflete a sua curiosidade artística e a sua capacidade de reunir músicos em torno de projetos autênticos e criativos.</p><p>Através das suas gravações e dos seus concertos, Rich'Art coloca o seu talento ao serviço de composições originais, apresentando uma música viva, sincera e generosa, marcada pela improvisação, pela partilha e pela emoção.</p>"
       }, 
       "roles": ["leadvocals", "guitar", "bass", "saxophone", "keyboard"],
       "range": "2006-"
@@ -27,23 +49,47 @@
   "pastMembers": [],
   "events": [
     {
-      "title": "Éphémère'n'Roll",
-      "picture": "MBPEVT027.webp",
+      "name": "Éphémère'n'Roll",
+      "picture": {
+        "credit": "Messe Basse Production",
+        "image": {
+          "formats": {
+            "medium": {
+              "url": "assets/img/events/MBPEVT027.webp"
+            }
+          }
+        }
+      },
       "date": "2026-01-17",
       "place": "Le Tremplin, Châteaufort",
       "url": "https://www.facebook.com/events/748947891514829",
       "description": {
+        "de": "<p>Ein Tag. Sieben Bands. Riffs, Lachen und neue Begegnungen. Am 17. Januar 2026 wird Châteaufort für einen Tag zur Hauptstadt des Heavy Sounds. Willkommen bei Éphémère'n'Roll – wo Musik zum Leben erwacht, wenn auch nur für einen Moment.</p>",
+        "en": "<p>One day. Seven bands. Riffs, laughter, and new connections. On January 17, 2026, Châteaufort becomes the capital of heavy sound for a single day. Welcome to Éphémère'n'Roll — where music comes alive, if only for a moment.</p>",
+        "es": "<p>Un día. Siete bandas. Riffs, risas y nuevas conexiones. El 17 de enero de 2026, Châteaufort se convierte por un día en la capital del sonido más potente. Bienvenidos a Éphémère'n'Roll, donde la música cobra vida, aunque solo sea por un instante.</p>",
         "fr": "<p>Un jour. Sept groupes. Des riffs, des rires et des rencontres. Le 17 janvier 2026, Châteaufort devient la capitale du gros son le temps d'une journée. Bienvenue à Éphémère'n'Roll — là où la musique vit, le temps d'un instant.</p>",
-        "en": "<p>One day. Seven bands. Riffs, laughter, and new connections. On January 17, 2026, Châteaufort becomes the capital of heavy sound for a single day. Welcome to Éphémère'n'Roll — where music comes alive, if only for a moment.</p>"
+        "it": "<p>Un giorno. Sette band. Riff, risate e nuove connessioni. Il 17 gennaio 2026, Châteaufort diventa per un giorno la capitale del suono pesante. Benvenuti a Éphémère'n'Roll, dove la musica prende vita, seppur per un solo momento.</p>",
+        "pt": "<p>Um dia. Sete bandas. Riffs, gargalhadas e novas ligações. No dia 17 de janeiro de 2026, Châteaufort torna-se, por um único dia, a capital do som pesado. Bem-vindos ao Éphémère'n'Roll — onde a música ganha vida, nem que seja por um instante!</p>"
       }    
     }
   ],
   "releases": [
     {
-      "title": "Space Road",
+      "name": "Space Road",
       "artist": "Rich'Art",
-      "cover": "Road.webp",
-      "audio": "SpaceExtract.mp3",
+      "cover": {
+        "credit": "Richard Braun",
+        "image": {
+          "formats": {
+            "medium": {
+              "url": "assets/img/releases/Road.webp"
+            }
+          }
+        }
+      },
+      "audio": {
+        "url": "assets/audio/SpaceExtract.mp3"
+      },
       "date": "2026-11-20",
       "duration": "59:31",
       "label": "Messe Basse Production",
@@ -52,107 +98,128 @@
       "links": [
         {
           "type": "spotify",
+          "name": "Spotify",
           "url": "https://open.spotify.com/album/24RlaWTXeH9Dj79Bl8MiEd"
         }, {
           "type": "apple",
+          "name": "Apple Music",
           "url": "https://music.apple.com/fr/album/space-road/6830182917"
         }, {
           "type": "amazon",
+          "name": "Amazon Music",
           "url": "https://music.amazon.fr/albums/B0HQ511P95"
         }, {
           "type": "deezer",
+          "name": "Deezer",
           "url": "https://www.deezer.com/us/album/1136839601"
         }, {
           "type": "youtube",
+          "name": "YouTube",
           "url": "https://www.youtube.com/watch?v=ko9TzN1uaRs&list=PLJ1o_hJ0Flxg"
         }, {
           "type": "bandcamp",
+          "name": "Bandcamp",
           "url": "https://rich-art.bandcamp.com/album/space-road"
         }
       ],
       "moreLinks": [
         {
           "type": "tidal",
+          "name": "Tidal",
           "url": "https://tidal.com/album/575321754"
         }, {
           "type": "genius",
+          "name": "Genius",
           "url": ""
         }, {
           "type": "discogs",
+          "name": "Discogs",
           "url": "https://www.discogs.com/release/39122349"
         }, {
           "type": "musicbrainz",
+          "name": "Musicbrainz",
           "url": "https://musicbrainz.org/release/42e86536-eae0-4373-af11-5b86a7ed3e2f"
         }
       ],
       "tracks": [
         {
-          "title": "The Race",
+          "name": "The Race",
           "duration": "6:10",
           "composer": "Rich'Art",
           "author": ""
         }, {
-          "title": "Hard Worker",
+          "name": "Hard Worker",
           "duration": "5:28",
           "composer": "Rich'Art",
           "author": ""
         }, {
-          "title": "Life Is A Gift",
+          "name": "Life Is A Gift",
           "duration": "5:29",
           "composer": "Rich'Art",
           "author": ""
         }, {
-          "title": "Love Is Everywhere",
+          "name": "Love Is Everywhere",
           "duration": "3:26",
           "composer": "Rich'Art",
           "author": ""
         }, {
-          "title": "Planet Rock",
+          "name": "Planet Rock",
           "duration": "3:59",
           "composer": "Rich'Art",
           "author": ""
         }, {
-          "title": "Peace In The Universe",
+          "name": "Peace In The Universe",
           "duration": "6:39",
           "composer": "Rich'Art",
           "author": ""
         }, {
-          "title": "Tres Hombres From Texas",
+          "name": "Tres Hombres From Texas",
           "duration": "4:02",
           "composer": "Rich'Art",
           "author": ""
         }, {
-          "title": "Asia",
+          "name": "Asia",
           "duration": "4:30",
           "composer": "Rich'Art",
           "author": ""
         }, {
-          "title": "Hip Hop On The Moon",
+          "name": "Hip Hop On The Moon",
           "duration": "5:27",
           "composer": "Rich'Art",
           "author": ""
         }, {
-          "title": "Big Band Blues",
+          "name": "Big Band Blues",
           "duration": "3:27",
           "composer": "Rich'Art",
           "author": ""
         }, {
-          "title": "Rock The Groove",
+          "name": "Rock The Groove",
           "duration": "4:16",
           "composer": "Rich'Art",
           "author": ""
         }, {
-          "title": "Space Road",
+          "name": "Space Road",
           "duration": "6:32",
           "composer": "Rich'Art",
           "author": ""
         }
       ]
     }, {
-      "title": "Rock The Groove",
+      "name": "Rock The Groove",
       "artist": "Rich'Art",
-      "cover": "Groove.webp",
-      "audio": "GrooveExtract.mp3",
+      "cover": {
+        "credit": "Richard Braun",
+        "image": {
+          "formats": {
+            "medium": {
+              "url": "assets/img/releases/Groove.webp"
+            }
+          }
+        }
+      },
+      "audio": {
+        "url": "assets/audio/GrooveExtract.mp3"
+      },
       "date": "2026-11-13",
       "duration": "04:16",
       "label": "Messe Basse Production",
@@ -161,52 +228,73 @@
       "links": [
         {
           "type": "spotify",
+          "name": "Spotify",
           "url": ""
         }, {
           "type": "apple",
+          "name": "Apple Music",
           "url": ""
         }, {
           "type": "amazon",
+          "name": "Amazon Music",
           "url": ""
         }, {
           "type": "deezer",
+          "name": "Deezer",
           "url": ""
         }, {
           "type": "youtube",
+          "name": "YouTube",
           "url": "https://www.youtube.com/watch?v=64dcc10Cxzw"
         }, {
           "type": "bandcamp",
+          "name": "Bandcamp",
           "url": ""
         }
       ],
       "moreLinks": [
         {
           "type": "tidal",
+          "name": "Tidal",
           "url": ""
         }, {
           "type": "genius",
+          "name": "Genius",
           "url": ""
         }, {
           "type": "discogs",
+          "name": "Discogs",
           "url": ""
         }, {
           "type": "musicbrainz",
+          "name": "Musicbrainz",
           "url": ""
         }
       ],
       "tracks": [
         {
-          "title": "Rock The Grove",
+          "name": "Rock The Grove",
           "duration": "4:16",
           "composer": "Rich'Art",
           "author": ""
         }
       ]
     }, {
-      "title": "Big Band Blues",
+      "name": "Big Band Blues",
       "artist": "Rich'Art",
-      "cover": "Big.webp",
-      "audio": "BigExtract.mp3",
+      "cover": {
+        "credit": "Richard Braun",
+        "image": {
+          "formats": {
+            "medium": {
+              "url": "assets/img/releases/Big.webp"
+            }
+          }
+        }
+      },
+      "audio": {
+        "url": "assets/audio/BigExtract.mp3"
+      },
       "date": "2026-11-06",
       "duration": "03:28",
       "label": "Messe Basse Production",
@@ -215,52 +303,73 @@
       "links": [
         {
           "type": "spotify",
+          "name": "Spotify",
           "url": ""
         }, {
           "type": "apple",
+          "name": "Apple Music",
           "url": ""
         }, {
           "type": "amazon",
+          "name": "Amazon Music",
           "url": ""
         }, {
           "type": "deezer",
+          "name": "Deezer",
           "url": ""
         }, {
           "type": "youtube",
+          "name": "YouTube",
           "url": "https://www.youtube.com/watch?v=QYpFfXAGfIQ"
         }, {
           "type": "bandcamp",
+          "name": "Bandcamp",
           "url": ""
         }
       ],
       "moreLinks": [
         {
           "type": "tidal",
+          "name": "Tidal",
           "url": ""
         }, {
           "type": "genius",
+          "name": "Genius",
           "url": ""
         }, {
           "type": "discogs",
+          "name": "Discogs",
           "url": ""
         }, {
           "type": "musicbrainz",
+          "name": "Musicbrainz",
           "url": ""
         }
       ],
       "tracks": [
         {
-          "title": "Big Band Blues",
+          "name": "Big Band Blues",
           "duration": "3:28",
           "composer": "Rich'Art",
           "author": ""
         }
       ]
     }, {
-      "title": "Hip Hop On The Moon",
+      "name": "Hip Hop On The Moon",
       "artist": "Rich'Art",
-      "cover": "Hip.webp",
-      "audio": "HipExtract.mp3",
+      "cover": {
+        "credit": "Richard Braun",
+        "image": {
+          "formats": {
+            "medium": {
+              "url": "assets/img/releases/Hip.webp"
+            }
+          }
+        }
+      },
+      "audio": {
+        "url": "assets/audio/HipExtract.mp3"
+      },
       "date": "2026-10-30",
       "duration": "05:27",
       "label": "Messe Basse Production",
@@ -269,52 +378,73 @@
       "links": [
         {
           "type": "spotify",
+          "name": "Spotify",
           "url": ""
         }, {
           "type": "apple",
+          "name": "Apple Music",
           "url": ""
         }, {
           "type": "amazon",
+          "name": "Amazon Music",
           "url": ""
         }, {
           "type": "deezer",
+          "name": "Deezer",
           "url": ""
         }, {
           "type": "youtube",
+          "name": "YouTube",
           "url": "https://www.youtube.com/watch?v=E_1yZb4xov0"
         }, {
           "type": "bandcamp",
+          "name": "Bandcamp",
           "url": ""
         }
       ],
       "moreLinks": [
         {
           "type": "tidal",
+          "name": "Tidal",
           "url": ""
         }, {
           "type": "genius",
+          "name": "Genius",
           "url": ""
         }, {
           "type": "discogs",
+          "name": "Discogs",
           "url": ""
         }, {
           "type": "musicbrainz",
+          "name": "Musicbrainz",
           "url": ""
         }
       ],
       "tracks": [
         {
-          "title": "Hip Hop On The Moon",
+          "name": "Hip Hop On The Moon",
           "duration": "5:27",
           "composer": "Rich'Art",
           "author": ""
         }
       ]
     }, {
-      "title": "Asia",
+      "name": "Asia",
       "artist": "Rich'Art",
-      "cover": "Asia.webp",
-      "audio": "AsiaExtract.mp3",
+      "cover": {
+        "credit": "Richard Braun",
+        "image": {
+          "formats": {
+            "medium": {
+              "url": "assets/img/releases/Asia.webp"
+            }
+          }
+        }
+      },
+      "audio": {
+        "url": "assets/audio/AsiaExtract.mp3"
+      },
       "date": "2026-10-23",
       "duration": "04:30",
       "label": "Messe Basse Production",
@@ -323,52 +453,73 @@
       "links": [
         {
           "type": "spotify",
+          "name": "Spotify",
           "url": ""
         }, {
           "type": "apple",
+          "name": "Apple Music",
           "url": ""
         }, {
           "type": "amazon",
+          "name": "Amazon Music",
           "url": ""
         }, {
           "type": "deezer",
+          "name": "Deezer",
           "url": ""
         }, {
           "type": "youtube",
+          "name": "YouTube",
           "url": "https://www.youtube.com/watch?v=-HMU4aD_mLA"
         }, {
           "type": "bandcamp",
+          "name": "Bandcamp",
           "url": ""
         }
       ],
       "moreLinks": [
         {
           "type": "tidal",
+          "name": "Tidal",
           "url": ""
         }, {
           "type": "genius",
+          "name": "Genius",
           "url": ""
         }, {
           "type": "discogs",
+          "name": "Discogs",
           "url": ""
         }, {
           "type": "musicbrainz",
+          "name": "Musicbrainz",
           "url": ""
         }
       ],
       "tracks": [
         {
-          "title": "Asia",
+          "name": "Asia",
           "duration": "4:30",
           "composer": "Rich'Art",
           "author": ""
         }
       ]
     }, {
-      "title": "Tres Hombres From Texas",
+      "name": "Tres Hombres From Texas",
       "artist": "Rich'Art",
-      "cover": "Texas.webp",
-      "audio": "TexasExtract.mp3",
+      "cover": {
+        "credit": "Richard Braun",
+        "image": {
+          "formats": {
+            "medium": {
+              "url": "assets/img/releases/Texas.webp"
+            }
+          }
+        }
+      },
+      "audio": {
+        "url": "assets/audio/TexasExtract.mp3"
+      },
       "date": "2026-10-16",
       "duration": "04:02",
       "label": "Messe Basse Production",
@@ -377,52 +528,73 @@
       "links": [
         {
           "type": "spotify",
+          "name": "Spotify",
           "url": ""
         }, {
           "type": "apple",
+          "name": "Apple Music",
           "url": ""
         }, {
           "type": "amazon",
+          "name": "Amazon Music",
           "url": ""
         }, {
           "type": "deezer",
+          "name": "Deezer",
           "url": ""
         }, {
           "type": "youtube",
+          "name": "YouTube",
           "url": "https://www.youtube.com/watch?v=ffV8hSFXuMI"
         }, {
           "type": "bandcamp",
+          "name": "Bandcamp",
           "url": ""
         }
       ],
       "moreLinks": [
         {
           "type": "tidal",
+          "name": "Tidal",
           "url": ""
         }, {
           "type": "genius",
+          "name": "Genius",
           "url": ""
         }, {
           "type": "discogs",
+          "name": "Discogs",
           "url": ""
         }, {
           "type": "musicbrainz",
+          "name": "Musicbrainz",
           "url": ""
         }
       ],
       "tracks": [
         {
-          "title": "Tres Hombres From Texas",
+          "name": "Tres Hombres From Texas",
           "duration": "4:02",
           "composer": "Rich'Art",
           "author": ""
         }
       ]
     }, {
-      "title": "Peace In The Universe",
+      "name": "Peace In The Universe",
       "artist": "Rich'Art",
-      "cover": "Peace.webp",
-      "audio": "PeaceExtract.mp3",
+      "cover": {
+        "credit": "Richard Braun",
+        "image": {
+          "formats": {
+            "medium": {
+              "url": "assets/img/releases/Peace.webp"
+            }
+          }
+        }
+      },
+      "audio": {
+        "url": "assets/audio/PeaceExtract.mp3"
+      },
       "date": "2026-10-09",
       "duration": "06:40",
       "label": "Messe Basse Production",
@@ -431,52 +603,73 @@
       "links": [
         {
           "type": "spotify",
+          "name": "Spotify",
           "url": ""
         }, {
           "type": "apple",
+          "name": "Apple Music",
           "url": ""
         }, {
           "type": "amazon",
+          "name": "Amazon Music",
           "url": ""
         }, {
           "type": "deezer",
+          "name": "Deezer",
           "url": ""
         }, {
           "type": "youtube",
+          "name": "YouTube",
           "url": "https://www.youtube.com/watch?v=l_syBMpS8JU"
         }, {
           "type": "bandcamp",
+          "name": "Bandcamp",
           "url": ""
         }
       ],
       "moreLinks": [
         {
           "type": "tidal",
+          "name": "Tidal",
           "url": ""
         }, {
           "type": "genius",
+          "name": "Genius",
           "url": ""
         }, {
           "type": "discogs",
+          "name": "Discogs",
           "url": ""
         }, {
           "type": "musicbrainz",
+          "name": "Musicbrainz",
           "url": ""
         }
       ],
       "tracks": [
         {
-          "title": "Peace In The Universe",
+          "name": "Peace In The Universe",
           "duration": "6:40",
           "composer": "Rich'Art",
           "author": ""
         }
       ]
     }, {
-      "title": "Hard Worker",
+      "name": "Hard Worker",
       "artist": "Rich'Art",
-      "cover": "Worker.webp",
-      "audio": "WorkerExtract.mp3",
+      "cover": {
+        "credit": "Richard Braun",
+        "image": {
+          "formats": {
+            "medium": {
+              "url": "assets/img/releases/Worker.webp"
+            }
+          }
+        }
+      },
+      "audio": {
+        "url": "assets/audio/WorkerExtract.mp3"
+      },
       "date": "2026-10-02",
       "duration": "05:28",
       "label": "Messe Basse Production",
@@ -485,52 +678,73 @@
       "links": [
         {
           "type": "spotify",
+          "name": "Spotify",
           "url": ""
         }, {
           "type": "apple",
+          "name": "Apple Music",
           "url": ""
         }, {
           "type": "amazon",
+          "name": "Amazon Music",
           "url": ""
         }, {
           "type": "deezer",
+          "name": "Deezer",
           "url": ""
         }, {
           "type": "youtube",
+          "name": "YouTube",
           "url": "https://www.youtube.com/watch?v=mEAalbe3LHk"
         }, {
           "type": "bandcamp",
+          "name": "Bandcamp",
           "url": ""
         }
       ],
       "moreLinks": [
         {
           "type": "tidal",
+          "name": "Tidal",
           "url": ""
         }, {
           "type": "genius",
+          "name": "Genius",
           "url": ""
         }, {
           "type": "discogs",
+          "name": "Discogs",
           "url": ""
         }, {
           "type": "musicbrainz",
+          "name": "Musicbrainz",
           "url": ""
         }
       ],
       "tracks": [
         {
-          "title": "Hard Worker",
+          "name": "Hard Worker",
           "duration": "5:28",
           "composer": "Rich'Art",
           "author": ""
         }
       ]
     }, {
-      "title": "Life Is A Gift",
+      "name": "Life Is A Gift",
       "artist": "Rich'Art",
-      "cover": "Gift.webp",
-      "audio": "GiftExtract.mp3",
+      "cover": {
+        "credit": "Richard Braun",
+        "image": {
+          "formats": {
+            "medium": {
+              "url": "assets/img/releases/Gift.webp"
+            }
+          }
+        }
+      },
+      "audio": {
+        "url": "assets/audio/GiftExtract.mp3"
+      },
       "date": "2026-09-25",
       "duration": "05:29",
       "label": "Messe Basse Production",
@@ -539,52 +753,73 @@
       "links": [
         {
           "type": "spotify",
+          "name": "Spotify",
           "url": ""
         }, {
           "type": "apple",
+          "name": "Apple Music",
           "url": ""
         }, {
           "type": "amazon",
+          "name": "Amazon Music",
           "url": ""
         }, {
           "type": "deezer",
+          "name": "Deezer",
           "url": ""
         }, {
           "type": "youtube",
+          "name": "YouTube",
           "url": "https://www.youtube.com/watch?v=V_I4YBrWEEo"
         }, {
           "type": "bandcamp",
+          "name": "Bandcamp",
           "url": ""
         }
       ],
       "moreLinks": [
         {
           "type": "tidal",
+          "name": "Tidal",
           "url": ""
         }, {
           "type": "genius",
+          "name": "Genius",
           "url": ""
         }, {
           "type": "discogs",
+          "name": "Discogs",
           "url": ""
         }, {
           "type": "musicbrainz",
+          "name": "Musicbrainz",
           "url": ""
         }
       ],
       "tracks": [
         {
-          "title": "Life Is A Gift",
+          "name": "Life Is A Gift",
           "duration": "5:29",
           "composer": "Rich'Art",
           "author": ""
         }
       ]
     }, {
-      "title": "Planet Rock",
+      "name": "Planet Rock",
       "artist": "Rich'Art",
-      "cover": "Planet.webp",
-      "audio": "PlanetExtract.mp3",
+      "cover": {
+        "credit": "Richard Braun",
+        "image": {
+          "formats": {
+            "medium": {
+              "url": "assets/img/releases/Planet.webp"
+            }
+          }
+        }
+      },
+      "audio": {
+        "url": "assets/audio/PlanetExtract.mp3"
+      },
       "date": "2026-09-18",
       "duration": "03:59",
       "label": "Messe Basse Production",
@@ -593,52 +828,73 @@
       "links": [
         {
           "type": "spotify",
+          "name": "Spotify",
           "url": "https://open.spotify.com/album/2SuwshBEvOt8mAbFYZNgzm"
         }, {
           "type": "apple",
+          "name": "Apple Music",
           "url": "https://music.apple.com/us/album/planet-rock-single/6808195629"
         }, {
           "type": "amazon",
+          "name": "Amazon Music",
           "url": "https://music.amazon.fr/albums/B0HHN935ZW"
         }, {
           "type": "deezer",
+          "name": "Deezer",
           "url": "https://www.deezer.com/us/album/1069971252"
         }, {
           "type": "youtube",
+          "name": "YouTube",
           "url": "https://www.youtube.com/watch?v=EgRVU79whyY&list=PLHPtRAtE5EeA"
         }, {
           "type": "bandcamp",
+          "name": "Bandcamp",
           "url": "https://rich-art.bandcamp.com/album/planet-rock"
         }
       ],
       "moreLinks": [
         {
           "type": "tidal",
+          "name": "Tidal",
           "url": "https://tidal.com/album/558084899"
         }, {
           "type": "genius",
+          "name": "Genius",
           "url": "https://genius.com/albums/Richart-fra/Space-road"
         }, {
           "type": "discogs",
+          "name": "Discogs",
           "url": "https://www.discogs.com/release/38343312"
         }, {
           "type": "musicbrainz",
+          "name": "Musicbrainz",
           "url": "https://musicbrainz.org/release/1e07b189-ad83-4b32-bcdb-7122a59456d7"
         }
       ],
       "tracks": [
         {
-          "title": "Planet Rock",
+          "name": "Planet Rock",
           "duration": "3:59",
           "composer": "Rich'Art",
           "author": ""
         }
       ]
     }, {
-      "title": "Love Is Everywhere",
+      "name": "Love Is Everywhere",
       "artist": "Rich'Art",
-      "cover": "Love.webp",
-      "audio": "LoveExtract.mp3",
+      "cover": {
+        "credit": "Richard Braun",
+        "image": {
+          "formats": {
+            "medium": {
+              "url": "assets/img/releases/Love.webp"
+            }
+          }
+        }
+      },
+      "audio": {
+        "url": "assets/audio/LoveExtract.mp3"
+      },
       "date": "2026-09-11",
       "duration": "03:26",
       "label": "Messe Basse Production",
@@ -647,52 +903,73 @@
       "links": [
         {
           "type": "spotify",
+          "name": "Spotify",
           "url": "https://open.spotify.com/album/5cw4Irylwgc8jsuJOQS0Pg"
         }, {
           "type": "apple",
+          "name": "Apple Music",
           "url": "https://music.apple.com/us/album/love-is-everywhere-single/6808171428"
         }, {
           "type": "amazon",
+          "name": "Amazon Music",
           "url": "https://music.amazon.fr/albums/B0HHN2KXW5"
         }, {
           "type": "deezer",
+          "name": "Deezer",
           "url": "https://www.deezer.com/us/album/1069861971"
         }, {
           "type": "youtube",
+          "name": "YouTube",
           "url": "https://www.youtube.com/watch?v=yPIQrKEDaw8&list=PLH9_VVvjJm9Q"
         }, {
           "type": "bandcamp",
+          "name": "Bandcamp",
           "url": "https://rich-art.bandcamp.com/album/love-is-everywhere"
         }
       ],
       "moreLinks": [
         {
           "type": "tidal",
+          "name": "Tidal",
           "url": "https://tidal.com/album/558040861"
         }, {
           "type": "genius",
+          "name": "Genius",
           "url": "https://genius.com/albums/Richart-fra/Space-road"
         }, {
           "type": "discogs",
+          "name": "Discogs",
           "url": "https://www.discogs.com/release/38343261"
         }, {
           "type": "musicbrainz",
+          "name": "Musicbrainz",
           "url": "https://musicbrainz.org/release/0915480b-d2a3-460f-a0e0-d33fd257d0ac"
         }
       ],
       "tracks": [
         {
-          "title": "Love Is Everywhere",
+          "name": "Love Is Everywhere",
           "duration": "3:26",
           "composer": "Rich'Art",
           "author": ""
         }
       ]
     }, {
-      "title": "The Race",
+      "name": "The Race",
       "artist": "Rich'Art",
-      "cover": "Race.webp",
-      "audio": "RaceExtract.mp3",
+      "cover": {
+        "credit": "Richard Braun",
+        "image": {
+          "formats": {
+            "medium": {
+              "url": "assets/img/releases/Race.webp"
+            }
+          }
+        }
+      },
+      "audio": {
+        "url": "assets/audio/RaceExtract.mp3"
+      },
       "date": "2026-09-04",
       "duration": "06:11",
       "label": "Messe Basse Production",
@@ -701,52 +978,73 @@
       "links": [
         {
           "type": "spotify",
+          "name": "Spotify",
           "url": "https://open.spotify.com/album/4uVtxMBAZwfsuPPSvZYwOT"
         }, {
           "type": "apple",
+          "name": "Apple Music",
           "url": "https://music.apple.com/us/album/the-race-single/6806211506"
         }, {
           "type": "amazon",
+          "name": "Amazon Music",
           "url": "https://music.amazon.fr/albums/B0HGY1SWY7"
         }, {
           "type": "deezer",
+          "name": "Deezer",
           "url": "https://www.deezer.com/us/album/1065093421"
         }, {
           "type": "youtube",
+          "name": "YouTube",
           "url": "https://www.youtube.com/watch?v=ko9TzN1uaRs&list=PLJ1o_hJ0Flxg"
         }, {
           "type": "bandcamp",
+          "name": "Bandcamp",
           "url": "https://rich-art.bandcamp.com/album/the-race"
         }
       ],
       "moreLinks": [
         {
           "type": "tidal",
+          "name": "Tidal",
           "url": "https://tidal.com/album/556354145"
         }, {
           "type": "genius",
+          "name": "Genius",
           "url": "https://genius.com/albums/Richart-fra/Space-road"
         }, {
           "type": "discogs",
+          "name": "Discogs",
           "url": "https://www.discogs.com/release/38332233"
         }, {
           "type": "musicbrainz",
+          "name": "Musicbrainz",
           "url": "https://musicbrainz.org/release/0b1bccad-a302-430d-9b71-698d4189a0cd"
         }
       ],
       "tracks": [
         {
-          "title": "The Race",
+          "name": "The Race",
           "duration": "6:11",
           "composer": "Rich'Art",
           "author": ""
         }
       ]
     }, {
-      "title": "The Jazzy SQY Club",
+      "name": "The Jazzy SQY Club",
       "artist": "Rich'Art",
-      "cover": "SQY.webp",
-      "audio": "SQYExtract.mp3",
+      "cover": {
+        "credit": "Anaïs van Gindertaelen",
+        "image": {
+          "formats": {
+            "medium": {
+              "url": "assets/img/releases/SQY.webp"
+            }
+          }
+        }
+      },
+      "audio": {
+        "url": "assets/audio/SQYExtract.mp3"
+      },
       "date": "2026-08-28",
       "duration": "01:02:04",
       "label": "Messe Basse Production",
@@ -755,107 +1053,128 @@
       "links": [
         {
           "type": "spotify",
+          "name": "Spotify",
           "url": "https://open.spotify.com/album/1QUFhUFzZIQcuSV2798eYq"
         }, {
           "type": "apple",
+          "name": "Apple Music",
           "url": "https://music.apple.com/us/album/the-jazzy-sqy-club/6781739249"
         }, {
           "type": "amazon",
+          "name": "Amazon Music",
           "url": "https://music.amazon.fr/albums/B0H5WX4RC4"
         }, {
           "type": "deezer",
+          "name": "Deezer",
           "url": "https://www.deezer.com/us/album/1008830591"
         }, {
           "type": "youtube",
+          "name": "YouTube",
           "url": "https://www.youtube.com/watch?v=C52bRlXa_58&list=PLbjkeey_X7hw"
         }, {
           "type": "bandcamp",
+          "name": "Bandcamp",
           "url": "https://rich-art.bandcamp.com/album/sensation"
         }
       ],
       "moreLinks": [
         {
           "type": "tidal",
+          "name": "Tidal",
           "url": "https://tidal.com/album/534593221"
         }, {
           "type": "genius",
+          "name": "Genius",
           "url": "https://genius.com/albums/Richart-fra/The-jazzy-sqy-club"
         }, {
           "type": "discogs",
+          "name": "Discogs",
           "url": "https://www.discogs.com/release/38057619"
         }, {
           "type": "musicbrainz",
+          "name": "Musicbrainz",
           "url": "https://musicbrainz.org/release/0b1bccad-a302-430d-9b71-698d4189a0cd"
         }
       ],
       "tracks": [
         {
-          "title": "Do You Want To Make Love In Space",
+          "name": "Do You Want To Make Love In Space",
           "duration": "5:25",
           "composer": "Rich'Art",
           "author": ""
         }, {
-          "title": "Kalachakra",
+          "name": "Kalachakra",
           "duration": "5:48",
           "composer": "Rich'Art",
           "author": ""
         }, {
-          "title": "Disco Party In The Castle",
+          "name": "Disco Party In The Castle",
           "duration": "3:19",
           "composer": "Rich'Art",
           "author": ""
         }, {
-          "title": "Time",
+          "name": "Time",
           "duration": "5:06",
           "composer": "Rich'Art",
           "author": ""
         }, {
-          "title": "Summer Funk",
+          "name": "Summer Funk",
           "duration": "4:44",
           "composer": "Rich'Art",
           "author": ""
         }, {
-          "title": "Tango Per Ruben",
+          "name": "Tango Per Ruben",
           "duration": "5:24",
           "composer": "Rich'Art",
           "author": ""
         }, {
-          "title": "Ready For The Trip",
+          "name": "Ready For The Trip",
           "duration": "5:14",
           "composer": "Rich'Art",
           "author": ""
         }, {
-          "title": "Saxy Sexy Funky",
+          "name": "Saxy Sexy Funky",
           "duration": "4:12",
           "composer": "Rich'Art",
           "author": ""
         }, {
-          "title": "Quantum Music",
+          "name": "Quantum Music",
           "duration": "7:25",
           "composer": "Rich'Art",
           "author": ""
         }, {
-          "title": "Have A Drink On A Terrace",
+          "name": "Have A Drink On A Terrace",
           "duration": "5:11",
           "composer": "Rich'Art",
           "author": ""
         }, {
-          "title": "New York City",
+          "name": "New York City",
           "duration": "3:29",
           "composer": "Rich'Art",
           "author": ""
         }, {
-          "title": "The Jazzy SQY Club",
+          "name": "The Jazzy SQY Club",
           "duration": "6:47",
           "composer": "Rich'Art",
           "author": ""
         }
       ]
     }, {
-      "title": "Sensation",
+      "name": "Sensation",
       "artist": "Rich'Art",
-      "cover": "Sensation.webp",
-      "audio": "SensationExtract.mp3",
+      "cover": {
+        "credit": "Charles Renault, Mathieu Boulogne",
+        "image": {
+          "formats": {
+            "medium": {
+              "url": "assets/img/releases/Sensation.webp"
+            }
+          }
+        }
+      },
+      "audio": {
+        "url": "assets/audio/SensationExtract.mp3"
+      },
       "date": "2026-08-21",
       "duration": "57:12",
       "label": "Messe Basse Production",
@@ -864,107 +1183,128 @@
       "links": [
         {
           "type": "spotify",
+          "name": "Spotify",
           "url": "https://open.spotify.com/album/2pP2vIDUptYMX7VEttVKYM"
         }, {
           "type": "apple",
+          "name": "Apple Music",
           "url": "https://music.apple.com/us/album/sensation/6795838799"
         }, {
           "type": "amazon",
+          "name": "Amazon Music",
           "url": "https://music.amazon.fr/albums/B0HC2WZ9M4"
         }, {
           "type": "deezer",
+          "name": "Deezer",
           "url": "https://www.deezer.com/us/album/1041008782"
         }, {
           "type": "youtube",
+          "name": "YouTube",
           "url": "https://www.youtube.com/watch?v=9HJwGiBxVyY&list=PLDb2b8IunEFc&pp=sAgC"
         }, {
           "type": "bandcamp",
+          "name": "Bandcamp",
           "url": "https://rich-art.bandcamp.com/album/sensation"
         }
       ],
       "moreLinks": [
         {
           "type": "tidal",
+          "name": "Tidal",
           "url": "https://tidal.com/album/547412212"
         }, {
           "type": "genius",
+          "name": "Genius",
           "url": "https://genius.com/albums/Richart-fra/Sensation"
         }, {
           "type": "discogs",
+          "name": "Discogs",
           "url": "https://www.discogs.com/release/38057535"
         }, {
           "type": "musicbrainz",
+          "name": "Musicbrainz",
           "url": "https://musicbrainz.org/release/0b1bccad-a302-430d-9b71-698d4189a0cd"
         }
       ],
       "tracks": [
         {
-          "title": "Sensation",
+          "name": "Sensation",
           "duration": "3:55",
           "composer": "Rich'Art",
           "author": "Rich'Art"
         }, {
-          "title": "Je Suis Fatigué",
+          "name": "Je Suis Fatigué",
           "duration": "4:12",
           "composer": "Rich'Art",
           "author": "Rich'Art"
         }, {
-          "title": "Y'A Tant À Faire",
+          "name": "Y'A Tant À Faire",
           "duration": "6:07",
           "composer": "Rich'Art",
           "author": "Rich'Art"
         }, {
-          "title": "Je Sais Je Sens",
+          "name": "Je Sais Je Sens",
           "duration": "4:08",
           "composer": "Rich'Art",
           "author": "Rich'Art"
         }, {
-          "title": "ADN",
+          "name": "ADN",
           "duration": "3:42",
           "composer": "Rich'Art",
           "author": "Rich'Art"
         }, {
-          "title": "Le Fanatique",
+          "name": "Le Fanatique",
           "duration": "4:48",
           "composer": "Rich'Art",
           "author": "Rich'Art"
         }, {
-          "title": "Mon Amour Toujours",
+          "name": "Mon Amour Toujours",
           "duration": "5:53",
           "composer": "Rich'Art",
           "author": "Rich'Art"
         }, {
-          "title": "Besoin De Toi",
+          "name": "Besoin De Toi",
           "duration": "4:53",
           "composer": "Rich'Art",
           "author": "Rich'Art"
         }, {
-          "title": "Où L'On Joue On Chante Et On Rit",
+          "name": "Où L'On Joue On Chante Et On Rit",
           "duration": "4:30",
           "composer": "Rich'Art",
           "author": "Rich'Art"
         }, {
-          "title": "Black Blanc Beur",
+          "name": "Black Blanc Beur",
           "duration": "5:24",
           "composer": "Rich'Art",
           "author": "Rich'Art"
         }, {
-          "title": "Parle",
+          "name": "Parle",
           "duration": "5:20",
           "composer": "Rich'Art",
           "author": "Rich'Art"
         }, {
-          "title": "Don't Stop The Music",
+          "name": "Don't Stop The Music",
           "duration": "4:20",
           "composer": "Rich'Art",
           "author": "Rich'Art"
         }
       ]
     }, {
-      "title": "Électron Libre",
+      "name": "Électron Libre",
       "artist": "Rich'Art",
-      "cover": "Électron.webp",
-      "audio": "ÉlectronExtract.mp3",
+      "cover": {
+        "credit": "Mathieu Boulogne",
+        "image": {
+          "formats": {
+            "medium": {
+              "url": "assets/img/releases/Électron.webp"
+            }
+          }
+        }
+      },
+      "audio": {
+        "url": "assets/audio/ÉlectronExtract.mp3"
+      },
       "date": "2026-08-14",
       "duration": "52:21",
       "label": "Messe Basse Production",
@@ -973,107 +1313,128 @@
       "links": [
         {
           "type": "spotify",
+          "name": "Spotify",
           "url": "https://open.spotify.com/album/1nFVgMqGlwepIlJUGhCOQq"
         }, {
           "type": "apple",
+          "name": "Apple Music",
           "url": "https://music.apple.com/us/album/%C3%A9lectron-libre/6791536154"
         }, {
           "type": "amazon",
+          "name": "Amazon Music",
           "url": "https://music.amazon.fr/albums/B0H94D3CHX"
         }, {
           "type": "deezer",
+          "name": "Deezer",
           "url": "https://www.deezer.com/us/album/1030522352"
         }, {
           "type": "youtube",
+          "name": "YouTube",
           "url": "https://www.youtube.com/watch?v=PSDo4iWXFd4&list=PLTsgUU_vIGs8&pp=sAgC"
         }, {
           "type": "bandcamp",
+          "name": "Bandcamp",
           "url": "https://rich-art.bandcamp.com/album/lectron-libre"
         }
       ],
       "moreLinks": [
         {
           "type": "tidal",
+          "name": "Tidal",
           "url": "https://tidal.com/album/543614896"
         }, {
           "type": "genius",
+          "name": "Genius",
           "url": "https://genius.com/albums/Richart-fra/Electron-libre"
         }, {
           "type": "discogs",
+          "name": "Discogs",
           "url": "https://www.discogs.com/release/38057487"
         }, {
           "type": "musicbrainz",
+          "name": "Musicbrainz",
           "url": "https://musicbrainz.org/release/72578e4b-0658-4531-b9f9-57e4092c4f8f"
         }
       ],
       "tracks": [
         {
-          "title": "Électron Libre",
+          "name": "Électron Libre",
           "duration": "2:36",
           "composer": "Rich'Art",
           "author": ""
         }, {
-          "title": "J'Aime Passer Du Temps Avec Toi",
+          "name": "J'Aime Passer Du Temps Avec Toi",
           "duration": "7:27",
           "composer": "Rich'Art",
           "author": ""
         }, {
-          "title": "Atomes Crochus",
+          "name": "Atomes Crochus",
           "duration": "4:20",
           "composer": "Rich'Art",
           "author": ""
         }, {
-          "title": "À Contre Courant",
+          "name": "À Contre Courant",
           "duration": "3:23",
           "composer": "Rich'Art",
           "author": ""
         }, {
-          "title": "Coup De Foudre",
+          "name": "Coup De Foudre",
           "duration": "4:24",
           "composer": "Rich'Art",
           "author": ""
         }, {
-          "title": "Y'A De L'Électricité Dans L'Air",
+          "name": "Y'A De L'Électricité Dans L'Air",
           "duration": "3:44",
           "composer": "Rich'Art",
           "author": ""
         }, {
-          "title": "Infiniment",
+          "name": "Infiniment",
           "duration": "4:08",
           "composer": "Rich'Art",
           "author": ""
         }, {
-          "title": "Blues Quantique",
+          "name": "Blues Quantique",
           "duration": "3:10",
           "composer": "Rich'Art",
           "author": ""
         }, {
-          "title": "Vases Communiquant",
+          "name": "Vases Communiquant",
           "duration": "5:37",
           "composer": "Rich'Art",
           "author": ""
         }, {
-          "title": "Tête En L'Air",
+          "name": "Tête En L'Air",
           "duration": "5:03",
           "composer": "Rich'Art",
           "author": ""
         }, {
-          "title": "L'Âme Y Hante Mon Coeur",
+          "name": "L'Âme Y Hante Mon Coeur",
           "duration": "2:59",
           "composer": "Rich'Art",
           "author": ""
         }, {
-          "title": "Particules D'Amour",
+          "name": "Particules D'Amour",
           "duration": "4:53",
           "composer": "Rich'Art",
           "author": ""
         }
       ]
     }, {
-      "title": "Un Voyage Sans Retour",
+      "name": "Un Voyage Sans Retour",
       "artist": "Rich'Art",
-      "cover": "Voyage.webp",
-      "audio": "VoyageExtract.mp3",
+      "cover": {
+        "credit": "Mathieu Boulogne",
+        "image": {
+          "formats": {
+            "medium": {
+              "url": "assets/img/releases/Voyage.webp"
+            }
+          }
+        }
+      },
+      "audio": {
+        "url": "assets/audio/VoyageExtract.mp3"
+      },
       "date": "2026-08-07",
       "duration": "01:08:11",
       "label": "Messe Basse Production",
@@ -1082,107 +1443,128 @@
       "links": [
         {
           "type": "spotify",
+          "name": "Spotify",
           "url": "https://open.spotify.com/album/6ws3ZIcv0k6vvnAoxt3Fr2"
         }, {
           "type": "apple",
+          "name": "Apple Music",
           "url": "https://music.apple.com/us/album/un-voyage-sans-retour/6789552236"
         }, {
           "type": "amazon",
+          "name": "Amazon Music",
           "url": "https://music.amazon.fr/albums/B0H8CX46VF"
         }, {
           "type": "deezer",
+          "name": "Deezer",
           "url": "https://www.deezer.com/us/album/1025748182"
         }, {
           "type": "youtube",
+          "name": "YouTube",
           "url": "https://www.youtube.com/watch?v=OKTXa6T-wlQ&list=PLUBzXpiVoUtA"
         }, {
           "type": "bandcamp",
+          "name": "Bandcamp",
           "url": "https://rich-art.bandcamp.com/album/un-voyage-sans-retour"
         }
       ],
       "moreLinks": [
         {
           "type": "tidal",
+          "name": "Tidal",
           "url": "https://tidal.com/album/541862335"
         }, {
           "type": "genius",
+          "name": "Genius",
           "url": "https://genius.com/albums/Richart-fra/Un-voyage-sans-retour"
         }, {
           "type": "discogs",
+          "name": "Discogs",
           "url": "https://www.discogs.com/release/38057433"
         }, {
           "type": "musicbrainz",
+          "name": "Musicbrainz",
           "url": "https://musicbrainz.org/release/760c6c86-2a42-419c-99a6-4d956c594ead"
         }
       ],
       "tracks": [
         {
-          "title": "Grosse Marcelle",
+          "name": "Grosse Marcelle",
           "duration": "3:33",
           "composer": "Rich'Art",
           "author": "Rich'Art"
         }, {
-          "title": "Terre Sans Frontières",
+          "name": "Terre Sans Frontières",
           "duration": "5:49", 
           "composer": "Rich'Art",
           "author": "Rich'Art"
         }, {
-          "title": "Hasta La Vista",
+          "name": "Hasta La Vista",
           "duration": "4:27",
           "composer": "Rich'Art",
           "author": "Rich'Art"
         }, {
-          "title": "Fais Comme Moi",
+          "name": "Fais Comme Moi",
           "duration": "4:16",
           "composer": "Rich'Art",
           "author": "Rich'Art"
         }, {
-          "title": "Trop Rock'n'Roll Pour Se Marier",
+          "name": "Trop Rock'n'Roll Pour Se Marier",
           "duration": "4:24",
           "composer": "Rich'Art",
           "author": "Rich'Art"
         }, {
-          "title": "Spacemaker",
+          "name": "Spacemaker",
           "duration": "8:29",
           "composer": "Rich'Art",
           "author": "Rich'Art"
         }, {
-          "title": "L'Âge De Paix",
+          "name": "L'Âge De Paix",
           "duration": "5:04",
           "composer": "Rich'Art",
           "author": "Rich'Art"
         }, {
-          "title": "Boogie Woogie And Grolles",
+          "name": "Boogie Woogie And Grolles",
           "duration": "5:30",
           "composer": "Rich'Art",
           "author": "Rich'Art"
         }, {
-          "title": "Sortir De La Norme",
+          "name": "Sortir De La Norme",
           "duration": "5:48",
           "composer": "Rich'Art",
           "author": "Rich'Art"
         }, {
-          "title": "Y Manquerait Plus Qu'on Travaille",
+          "name": "Y Manquerait Plus Qu'on Travaille",
           "duration": "4:57",
           "composer": "Rich'Art",
           "author": "Rich'Art"
         }, {
-          "title": "Une Romance De France",
+          "name": "Une Romance De France",
           "duration": "9:04",
           "composer": "Rich'Art",
           "author": "Rich'Art"
         }, {
-          "title": "Un Voyage Sans Retour",
+          "name": "Un Voyage Sans Retour",
           "duration": "6:50",
           "composer": "Rich'Art",
           "author": "Rich'Art"
         }
       ]
     }, {
-      "title": "Welcome To The Future",
+      "name": "Welcome To The Future",
       "artist": "Rich'Art",
-      "cover": "Future.webp",
-      "audio": "FutureExtract.mp3",
+      "cover": {
+        "credit": "Jonathan Bertolaccini",
+        "image": {
+          "formats": {
+            "medium": {
+              "url": "assets/img/releases/Future.webp"
+            }
+          }
+        }
+      },
+      "audio": {
+        "url": "assets/audio/FutureExtract.mp3"
+      },
       "date": "2026-07-31",
       "duration": "50:49",
       "label": "Messe Basse Production",
@@ -1191,107 +1573,128 @@
       "links": [
         {
           "type": "spotify",
+          "name": "Spotify",
           "url": "https://open.spotify.com/album/23OKN6nX6KzwOsrdETj9oj"
         }, {
           "type": "apple",
+          "name": "Apple Music",
           "url": "https://music.apple.com/us/album/welcome-to-the-future/6781739645"
         }, {
           "type": "amazon",
+          "name": "Amazon Music",
           "url": "https://music.amazon.fr/albums/B0H5WP5TQN"
         }, {
           "type": "deezer",
+          "name": "Deezer",
           "url": "https://www.deezer.com/us/album/1008830621"
         }, {
           "type": "youtube",
+          "name": "YouTube",
           "url": "https://www.youtube.com/watch?v=kjJatajQ0U4&list=PLOgTsDQifvqg"
         }, {
           "type": "bandcamp",
+          "name": "Bandcamp",
           "url": "https://rich-art.bandcamp.com/album/welcome-to-the-future"
         }
       ],
       "moreLinks": [
         {
           "type": "tidal",
+          "name": "Tidal",
           "url": "https://tidal.com/album/534593239"
         }, {
           "type": "genius",
+          "name": "Genius",
           "url": "https://genius.com/albums/Richart-fra/Welcome-to-the-future"
         }, {
           "type": "discogs",
+          "name": "Discogs",
           "url": "https://www.discogs.com/release/38008635"
         }, {
           "type": "musicbrainz",
+          "name": "Musicbrainz",
           "url": "https://musicbrainz.org/release/71474639-cbad-4839-83b7-811ae7232579"
         }
       ],
       "tracks": [
         {
-          "title": "Un Samedi Soir Sur Mars",
+          "name": "Un Samedi Soir Sur Mars",
           "duration": "3:56",
           "composer": "Rich'Art",
           "author": ""
         }, {
-          "title": "Une Journée Qui Groove",
+          "name": "Une Journée Qui Groove",
           "duration": "4:18",
           "composer": "Rich'Art",
           "author": ""
         }, {
-          "title": "High Fonk",
+          "name": "High Fonk",
           "duration": "3:33",
           "composer": "Rich'Art",
           "author": ""
         }, {
-          "title": "Joyeux Christmas",
+          "name": "Joyeux Christmas",
           "duration": "3:53",
           "composer": "Rich'Art",
           "author": ""
         }, {
-          "title": "Fonk Attitude",
+          "name": "Fonk Attitude",
           "duration": "5:30",
           "composer": "Rich'Art",
           "author": ""
         }, {
-          "title": "You Are My Sunshine",
+          "name": "You Are My Sunshine",
           "duration": "4:07",
           "composer": "Rich'Art",
           "author": ""
         }, {
-          "title": "La Brésilienne",
+          "name": "La Brésilienne",
           "duration": "5:10",
           "composer": "Rich'Art",
           "author": ""
         }, {
-          "title": "Welcome To The Future",
+          "name": "Welcome To The Future",
           "duration": "3:51",
           "composer": "Rich'Art",
           "author": ""
         }, {
-          "title": "En Transe",
+          "name": "En Transe",
           "duration": "4:29",
           "composer": "Rich'Art",
           "author": ""
         }, {
-          "title": "SQY Groove",
+          "name": "SQY Groove",
           "duration": "4:27",
           "composer": "Rich'Art",
           "author": ""
         }, {
-          "title": "Au Fond Du Temps",
+          "name": "Au Fond Du Temps",
           "duration": "4:24",
           "composer": "Rich'Art",
           "author": ""
         }, {
-          "title": "Terminus",
+          "name": "Terminus",
           "duration": "3:06",
           "composer": "Rich'Art",
           "author": ""
         }
       ]
     }, {
-      "title": "Paris Après Minuit",
+      "name": "Paris Après Minuit",
       "artist": "Rich'Art",
-      "cover": "Paris.webp",
-      "audio": "ParisExtract.mp3",
+      "cover": {
+        "credit": "Joelle Terol",
+        "image": {
+          "formats": {
+            "medium": {
+              "url": "assets/img/releases/Paris.webp"
+            }
+          }
+        }
+      },
+      "audio": {
+        "url": "assets/audio/ParisExtract.mp3"
+      },
       "date": "2026-07-24",
       "duration": "51:00",
       "label": "Messe Basse Production",
@@ -1300,107 +1703,128 @@
       "links": [
         {
           "type": "spotify",
+          "name": "Spotify",
           "url": "https://open.spotify.com/album/3gSvWY6elehhDhjUDPnsbz"
         }, {
           "type": "apple",
+          "name": "Apple Music",
           "url": "https://music.apple.com/us/album/paris-apr%C3%A8s-minuit/6781739386"
         }, {
           "type": "amazon",
+          "name": "Amazon Music",
           "url": "https://music.amazon.fr/albums/B0H5XBQDCN"
         }, {
           "type": "deezer",
+          "name": "Deezer",
           "url": "https://www.deezer.com/us/album/1008830561"
         }, {
           "type": "youtube",
+          "name": "YouTube",
           "url": "https://www.youtube.com/watch?v=sJtuQE_evks&list=PLfvHVby_INO4"
         }, {
           "type": "bandcamp",
+          "name": "Bandcamp",
           "url": "https://rich-art.bandcamp.com/album/paris-apr-s-minuit"
         }
       ],
       "moreLinks": [
         {
           "type": "tidal",
+          "name": "Tidal",
           "url": "https://tidal.com/album/534593200"
         }, {
           "type": "genius",
+          "name": "Genius",
           "url": "https://genius.com/albums/Richart-fra/Paris-apres-minuit"
         }, {
           "type": "discogs",
+          "name": "Discogs",
           "url": "https://www.discogs.com/release/37954002"
         }, {
           "type": "musicbrainz",
+          "name": "Musicbrainz",
           "url": "https://musicbrainz.org/release/b7239b6a-2e51-4877-acf6-4b8bea75d5f3"
         }
       ],
       "tracks": [
         {
-          "title": "En Retard",
+          "name": "En Retard",
           "duration": "5:29",
           "composer": "Rich'Art",
           "author": ""
         }, {
-          "title": "Jazzy Mais Funky",
+          "name": "Jazzy Mais Funky",
           "duration": "3:45",
           "composer": "Rich'Art",
           "author": ""
         }, {
-          "title": "Simplement Pour Toi",
+          "name": "Simplement Pour Toi",
           "duration": "2:50",
           "composer": "Rich'Art",
           "author": ""
         }, {
-          "title": "L'Équilibriste",
+          "name": "L'Équilibriste",
           "duration": "4:21",
           "composer": "Rich'Art",
           "author": ""
         }, {
-          "title": "Connexion",
+          "name": "Connexion",
           "duration": "4:20",
           "composer": "Rich'Art",
           "author": ""
         }, {
-          "title": "Le Bois De L'Étang",
+          "name": "Le Bois De L'Étang",
           "duration": "5:50",
           "composer": "Rich'Art",
           "author": ""
         }, {
-          "title": "Sentiment Amoureux",
+          "name": "Sentiment Amoureux",
           "duration": "3:00",
           "composer": "Rich'Art",
           "author": ""
         }, {
-          "title": "Paris Après Minuit",
+          "name": "Paris Après Minuit",
           "duration": "4:18",
           "composer": "Rich'Art",
           "author": ""
         }, {
-          "title": "Discrétion",
+          "name": "Discrétion",
           "duration": "4:00",
           "composer": "Rich'Art",
           "author": ""
         }, {
-          "title": "L'Air De Rien",
+          "name": "L'Air De Rien",
           "duration": "5:50",
           "composer": "Rich'Art",
           "author": ""
         }, {
-          "title": "La Versaillaise",
+          "name": "La Versaillaise",
           "duration": "4:46",
           "composer": "Rich'Art",
           "author": ""
         }, {
-          "title": "Très En Retard",
+          "name": "Très En Retard",
           "duration": "2:27",
           "composer": "Rich'Art",
           "author": ""
         }
       ]
     }, {
-      "title": "La Magie De La Vie",
+      "name": "La Magie De La Vie",
       "artist": "Rich'Art",
-      "cover": "Magie.webp",
-      "audio": "MagieExtract.mp3",
+      "cover": {
+        "credit": "Charles Renault",
+        "image": {
+          "formats": {
+            "medium": {
+              "url": "assets/img/releases/Magie.webp"
+            }
+          }
+        }
+      },
+      "audio": {
+        "url": "assets/audio/MagieExtract.mp3"
+      },
       "date": "2026-07-17",
       "duration": "54:37",
       "label": "Messe Basse Production",
@@ -1409,107 +1833,128 @@
       "links": [
         {
           "type": "spotify",
+          "name": "Spotify",
           "url": "https://open.spotify.com/album/1hobX8JZ9VgSuzpekTugy0"
         }, {
           "type": "apple",
+          "name": "Apple Music",
           "url": "https://music.apple.com/us/album/la-magie-de-la-vie/6781048300"
         }, {
           "type": "amazon",
+          "name": "Amazon Music",
           "url": "https://music.amazon.fr/albums/B0H5L1LYGJ"
         }, {
           "type": "deezer",
+          "name": "Deezer",
           "url": "https://www.deezer.com/us/album/1007067711"
         }, {
           "type": "youtube",
+          "name": "YouTube",
           "url": "https://www.youtube.com/watch?v=w1-CJ1weklk&list=PLKBu1TUUvO8Y"
         }, {
           "type": "bandcamp",
+          "name": "Bandcamp",
           "url": "https://rich-art.bandcamp.com/album/la-magie-de-la-vie"
         }
       ],
       "moreLinks": [
         {
           "type": "tidal",
+          "name": "Tidal",
           "url": "https://tidal.com/album/533953831"
         }, {
           "type": "genius",
+          "name": "Genius",
           "url": "https://genius.com/albums/Richart-fra/La-magie-de-la-vie"
         }, {
           "type": "discogs",
+          "name": "Discogs",
           "url": "https://www.discogs.com/release/37902726"
         }, {
           "type": "musicbrainz",
+          "name": "Musicbrainz",
           "url": "https://musicbrainz.org/release/d97a2f57-6f78-4230-a345-6b397cdc5f0d"
         }
       ],
       "tracks": [
         {
-          "title": "J'Aime J'Aime J'Aime",
+          "name": "J'Aime J'Aime J'Aime",
           "duration": "4:33",
           "composer": "Rich'Art",
           "author": "Rich'Art"
         }, {
-          "title": "La Magie De La Vie",
+          "name": "La Magie De La Vie",
           "duration": "4:38",
           "composer": "Rich'Art",
           "author": "Rich'Art"
         }, {
-          "title": "La Terre S'Est Mise À Tourner",
+          "name": "La Terre S'Est Mise À Tourner",
           "duration": "4:04",
           "composer": "Rich'Art",
           "author": "Rich'Art"
         }, {
-          "title": "Comme Un Arc-En-Ciel",
+          "name": "Comme Un Arc-En-Ciel",
           "duration": "3:54",
           "composer": "Rich'Art",
           "author": "Rich'Art"
         }, {
-          "title": "Funky Ou Groovy",
+          "name": "Funky Ou Groovy",
           "duration": "4:25",
           "composer": "Rich'Art",
           "author": "Rich'Art"
         }, {
-          "title": "Emmène-Moi Avec Toi",
+          "name": "Emmène-Moi Avec Toi",
           "duration": "4:56",
           "composer": "Rich'Art",
           "author": "Rich'Art"
         }, {
-          "title": "Petite Marine",
+          "name": "Petite Marine",
           "duration": "3:56",
           "composer": "Rich'Art",
           "author": "Rich'Art"
         }, {
-          "title": "Groove Groove",
+          "name": "Groove Groove",
           "duration": "5:01",
           "composer": "Rich'Art",
           "author": "Rich'Art"
         }, {
-          "title": "C'Est L'Amour",
+          "name": "C'Est L'Amour",
           "duration": "4:48",
           "composer": "Rich'Art",
           "author": "Rich'Art"
         }, {
-          "title": "C'Est Mieux Ainsi",
+          "name": "C'Est Mieux Ainsi",
           "duration": "6:41",
           "composer": "Rich'Art",
           "author": "Rich'Art"
         }, {
-          "title": "Les Ermites Mystiques",
+          "name": "Les Ermites Mystiques",
           "duration": "4:08",
           "composer": "Rich'Art",
           "author": "Rich'Art"
         }, {
-          "title": "Zen Zen Zen",
+          "name": "Zen Zen Zen",
           "duration": "3:59",
           "composer": "Rich'Art",
           "author": "Rich'Art"
         }
       ]
     }, {
-      "title": "Sérénité",
+      "name": "Sérénité",
       "artist": "Rich'Art",
-      "cover": "Sérénité.webp",
-      "audio": "SérénitéExtract.mp3",
+      "cover": {
+        "credit": "Joelle Terol",
+        "image": {
+          "formats": {
+            "medium": {
+              "url": "assets/img/releases/Sérénité.webp"
+            }
+          }
+        }
+      },
+      "audio": {
+        "url": "assets/audio/SérénitéExtract.mp3"
+      },
       "date": "2026-07-10",
       "duration": "50:07",
       "label": "Messe Basse Production",
@@ -1518,107 +1963,128 @@
       "links": [
         {
           "type": "spotify",
+          "name": "Spotify",
           "url": "https://open.spotify.com/album/0azsKuLGk1WYQ7s7X9ehmH"
         }, {
           "type": "apple",
+          "name": "Apple Music",
           "url": "https://music.apple.com/us/album/s%C3%A9r%C3%A9nit%C3%A9/6779576517"
         }, {
           "type": "amazon",
+          "name": "Amazon Music",
           "url": "https://music.amazon.fr/albums/B0H4X5PDL1"
         }, {
           "type": "deezer",
+          "name": "Deezer",
           "url": "https://www.deezer.com/us/album/1003559191"
         }, {
           "type": "youtube",
+          "name": "YouTube",
           "url": "https://www.youtube.com/watch?v=-cZWLEmkVzs&list=PLGv9RSsoyt08"
         }, {
           "type": "bandcamp",
+          "name": "Bandcamp",
           "url": "https://rich-art.bandcamp.com/album/s-r-nit"
         }
       ],
       "moreLinks": [
         {
           "type": "tidal",
+          "name": "Tidal",
           "url": "https://tidal.com/album/532769943"
         }, {
           "type": "genius",
+          "name": "Genius",
           "url": "https://genius.com/albums/Richart-fra/Serenite"
         }, {
           "type": "discogs",
+          "name": "Discogs",
           "url": "https://www.discogs.com/release/37826745"
         }, {
           "type": "musicbrainz",
+          "name": "Musicbrainz",
           "url": "https://musicbrainz.org/release/ee42dae1-9e0e-481b-bd1a-180112336fe7"
         }
       ],
       "tracks": [
         {
-          "title": "Sérénité",
+          "name": "Sérénité",
           "duration": "4:54",
           "composer": "Rich'Art",
           "author": "Rich'Art"
         }, {
-          "title": "Notre Père",
+          "name": "Notre Père",
           "duration": "3:14",
           "composer": "Rich'Art",
           "author": "Rich'Art"
         }, {
-          "title": "La Ballade Amoureuse",
+          "name": "La Ballade Amoureuse",
           "duration": "5:22",
           "composer": "Rich'Art",
           "author": "Rich'Art"
         }, {
-          "title": "Mots D'Amour",
+          "name": "Mots D'Amour",
           "duration": "3:57",
           "composer": "Rich'Art",
           "author": "Rich'Art"
         }, {
-          "title": "Le Rêve",
+          "name": "Le Rêve",
           "duration": "3:43",
           "composer": "Rich'Art",
           "author": "Rich'Art"
         }, {
-          "title": "Le Désordre Mélodique",
+          "name": "Le Désordre Mélodique",
           "duration": "5:00",
           "composer": "Rich'Art",
           "author": "Rich'Art"
         }, {
-          "title": "Petit Sourire Chétif",
+          "name": "Petit Sourire Chétif",
           "duration": "2:20",
           "composer": "Rich'Art",
           "author": "Rich'Art"
         }, {
-          "title": "Prière Pour Le Tibet",
+          "name": "Prière Pour Le Tibet",
           "duration": "3:42",
           "composer": "Rich'Art",
           "author": "Rich'Art"
         }, {
-          "title": "Bach Alors Et Moi",
+          "name": "Bach Alors Et Moi",
           "duration": "4:34",
           "composer": "Rich'Art",
           "author": "Rich'Art"
         }, {
-          "title": "Danse Celtique",
+          "name": "Danse Celtique",
           "duration": "3:32",
           "composer": "Rich'Art",
           "author": "Rich'Art"
         }, {
-          "title": "La Valse Salzbourgeoise",
+          "name": "La Valse Salzbourgeoise",
           "duration": "3:04",
           "composer": "Rich'Art",
           "author": "Rich'Art"
         }, {
-          "title": "L'Heure Des Braun",
+          "name": "L'Heure Des Braun",
           "duration": "6:41",
           "composer": "Rich'Art",
           "author": "Rich'Art"
         }
       ]
     }, {
-      "title": "Sur Les Montagnes D'Himalaya",
+      "name": "Sur Les Montagnes D'Himalaya",
       "artist": "Rich'Art",
-      "cover": "Montagnes.webp",
-      "audio": "MontagnesExtract.mp3",
+      "cover": {
+        "credit": "Joelle Terol",
+        "image": {
+          "formats": {
+            "medium": {
+              "url": "assets/img/releases/Montagnes.webp"
+            }
+          }
+        }
+      },
+      "audio": {
+        "url": "assets/audio/MontagnesExtract.mp3"
+      },
       "date": "2026-07-03",
       "duration": "1:00:40",
       "label": "Messe Basse Production",
@@ -1627,107 +2093,128 @@
       "links": [
         {
           "type": "spotify",
+          "name": "Spotify",
           "url": "https://open.spotify.com/album/3AGUlpQ0yeRJwNCOjbvOtr"
         }, {
           "type": "apple",
+          "name": "Apple Music",
           "url": "https://music.apple.com/us/album/sur-les-montagnes-dhimalaya/6783794214"
         }, {
           "type": "amazon",
+          "name": "Amazon Music",
           "url": "https://music.amazon.fr/albums/B0H6FT6913"
         }, {
           "type": "deezer",
+          "name": "Deezer",
           "url": "https://www.deezer.com/us/album/1012347911"
         }, {
           "type": "youtube",
+          "name": "YouTube",
           "url": "https://www.youtube.com/watch?v=ixWO9vfpywA&list=PLer-vwGp4imc"
         }, {
           "type": "bandcamp",
+          "name": "Bandcamp",
           "url": "https://rich-art.bandcamp.com/album/sur-les-montagnes-dhimalaya"
         }
       ],
       "moreLinks": [
         {
           "type": "tidal",
+          "name": "Tidal",
           "url": "https://tidal.com/album/535863336"
         }, {
           "type": "genius",
+          "name": "Genius",
           "url": "https://genius.com/albums/Richart-fra/Sur-les-montagnes-d-himalaya"            
         }, {
           "type": "discogs",
+          "name": "Discogs",
           "url": "https://www.discogs.com/release/37781454"
         }, {
           "type": "musicbrainz",
+          "name": "Musicbrainz",
           "url": "https://musicbrainz.org/release/921b829c-4bfc-4e44-94b2-c39374ebb952"
         }
       ],
       "tracks": [
         {
-          "title": "Sous Le Réverbère Du Bonheur",
+          "name": "Sous Le Réverbère Du Bonheur",
           "duration": "5:40",
           "composer": "Rich'Art",
           "author": "Rich'Art"
         }, {
-          "title": "La Vie En Bleue",
+          "name": "La Vie En Bleue",
           "duration": "3:00",
           "composer": "Rich'Art",
           "author": "Rich'Art"
         }, {
-          "title": "De Rome À Singapour",
+          "name": "De Rome À Singapour",
           "duration": "5:16",
           "composer": "Rich'Art",
           "author": "Rich'Art"
         }, {
-          "title": "Je Vis Dans Un Rêve",
+          "name": "Je Vis Dans Un Rêve",
           "duration": "5:49",
           "composer": "Rich'Art",
           "author": "Rich'Art"
         }, {
-          "title": "L'Île Magique",
+          "name": "L'Île Magique",
           "duration": "5:09",
           "composer": "Rich'Art",
           "author": "Rich'Art"
         }, {
-          "title": "La Chanteuse De Blues",
+          "name": "La Chanteuse De Blues",
           "duration": "3:02",
           "composer": "Rich'Art",
           "author": "Rich'Art"
         }, {
-          "title": "Recontre D'Un Soir",
+          "name": "Recontre D'Un Soir",
           "duration": "6:24",
           "composer": "Rich'Art",
           "author": "Rich'Art"
         }, {
-          "title": "Le Reflet Des Pensées",
+          "name": "Le Reflet Des Pensées",
           "duration": "4:13",
           "composer": "Rich'Art",
           "author": "Rich'Art"
         }, {
-          "title": "Les Amishs",
+          "name": "Les Amishs",
           "duration": "5:39",
           "composer": "Rich'Art",
           "author": "Rich'Art"
         }, {
-          "title": "Même Quand Le Soleil Se Lève",
+          "name": "Même Quand Le Soleil Se Lève",
           "duration": "3:55",
           "composer": "Rich'Art",
           "author": "Rich'Art"
         }, {
-          "title": "Fous Moi La Paix",
+          "name": "Fous Moi La Paix",
           "duration": "4:35",
           "composer": "Rich'Art",
           "author": "Rich'Art"
         }, {
-          "title": "Sur Les Montagnes D'Himalaya",
+          "name": "Sur Les Montagnes D'Himalaya",
           "duration": "7:53",
           "composer": "Rich'Art",
           "author": "Rich'Art"
         }
       ]
     }, {
-      "title": "Tout Autour De La Terre",
+      "name": "Tout Autour De La Terre",
       "artist": "Rich'Art",
-      "cover": "Terre.webp",
-      "audio": "TerreExtract.mp3",
+      "cover": {
+        "credit": "Joelle Terol",
+        "image": {
+          "formats": {
+            "medium": {
+              "url": "assets/img/releases/Terre.webp"
+            }
+          }
+        }
+      },
+      "audio": {
+        "url": "assets/audio/TerreExtract.mp3"
+      },
       "date": "2026-06-26",
       "duration": "49:27",
       "label": "Messe Basse Production",
@@ -1736,107 +2223,128 @@
       "links": [
         {
           "type": "spotify",
+          "name": "Spotify",
           "url": "https://open.spotify.com/album/70NwhGx7kW3OPKgXiJo7Hq"
         }, {
           "type": "apple",
+          "name": "Apple Music",
           "url": "https://music.apple.com/us/album/tout-autour-de-la-terre/6781675836"
         }, {
           "type": "amazon",
+          "name": "Amazon Music",
           "url": "https://music.amazon.fr/albums/B0H5VR9SHC"
         }, {
           "type": "deezer",
+          "name": "Deezer",
           "url": "https://www.deezer.com/us/album/1008658111"
         }, {
           "type": "youtube",
+          "name": "YouTube",
           "url": "https://www.youtube.com/watch?v=oKkrHSsdyLc&list=PLp5D05IpZHwKHImwh0nckYj_bohH2Sk8V"
         }, {
           "type": "bandcamp",
+          "name": "Bandcamp",
           "url": "https://rich-art.bandcamp.com/album/tout-autour-de-la-terre"
         }
       ],
       "moreLinks": [
         {
           "type": "tidal",
+          "name": "Tidal",
           "url": "https://tidal.com/album/534504603"
         }, {
           "type": "genius",
+          "name": "Genius",
           "url": "https://genius.com/albums/Richart-fra/Tout-autour-de-la-terre"            
         }, {
           "type": "discogs",
+          "name": "Discogs",
           "url": "https://www.discogs.com/release/37715298"
         }, {
           "type": "musicbrainz",
+          "name": "Musicbrainz",
           "url": "https://musicbrainz.org/release/34a9379a-27a4-4b7d-bf67-208407bc78ee"
         }
       ],
       "tracks": [
         {
-          "title": "Tout Autour De La Terre",
+          "name": "Tout Autour De La Terre",
           "duration": "4:45",
           "composer": "Rich'Art",
           "author": "Rich'Art"
         }, {
-          "title": "J'Ai Le Cœur Qui Bat",
+          "name": "J'Ai Le Cœur Qui Bat",
           "duration": "5:33",
           "composer": "Rich'Art",
           "author": "Rich'Art"
         }, {
-          "title": "Je Reste Cool",
+          "name": "Je Reste Cool",
           "duration": "5:18",
           "composer": "Rich'Art",
           "author": "Rich'Art"
         }, {
-          "title": "La Nuit Je M'Envole",
+          "name": "La Nuit Je M'Envole",
           "duration": "3:46",
           "composer": "Rich'Art",
           "author": "Rich'Art"
         }, {
-          "title": "Le Prince De Mercure",
+          "name": "Le Prince De Mercure",
           "duration": "7:08",
           "composer": "Rich'Art",
           "author": "Rich'Art"
         }, {
-          "title": "La Demoiselle De La Rochelle",
+          "name": "La Demoiselle De La Rochelle",
           "duration": "3:56",
           "composer": "Rich'Art",
           "author": "Rich'Art"
         }, {
-          "title": "Elle",
+          "name": "Elle",
           "duration": "6:17",
           "composer": "Rich'Art",
           "author": "Rich'Art"
         }, {
-          "title": "En Avignon",
+          "name": "En Avignon",
           "duration": "4:28",
           "composer": "Rich'Art",
           "author": "Rich'Art"
         }, {
-          "title": "Être Libre",
+          "name": "Être Libre",
           "duration": "6:50",
           "composer": "Rich'Art",
           "author": "Rich'Art"
         }, {
-          "title": "Donner Tout Son Amour",
+          "name": "Donner Tout Son Amour",
           "duration": "5:40",
           "composer": "Rich'Art",
           "author": "Rich'Art"
         }, {
-          "title": "La Raison S'En Va",
+          "name": "La Raison S'En Va",
           "duration": "4:08",
           "composer": "Rich'Art",
           "author": "Rich'Art"
         }, {
-          "title": "Toi",
+          "name": "Toi",
           "duration": "4:05",
           "composer": "Rich'Art",
           "author": "Rich'Art"
         }
       ]
     }, {
-      "title": "Vivre En Harmonie",
+      "name": "Vivre En Harmonie",
       "artist": "Rich'Art",
-      "cover": "Harmonie.webp",
-      "audio": "HarmonieExtract.mp3",
+      "cover": {
+        "credit": "Joelle Terol",
+        "image": {
+          "formats": {
+            "medium": {
+              "url": "assets/img/releases/Harmonie.webp"
+            }
+          }
+        }
+      },
+      "audio": {
+        "url": "assets/audio/HarmonieExtract.mp3"
+      },
       "date": "2026-06-19",
       "duration": "49:27",
       "label": "Messe Basse Production",
@@ -1845,107 +2353,128 @@
       "links": [
         {
           "type": "spotify",
+          "name": "Spotify",
           "url": "https://open.spotify.com/album/6wGgNuIOvvYye9BOVx3KOy"
         }, {
           "type": "apple",
+          "name": "Apple Music",
           "url": "https://music.apple.com/us/album/vivre-en-harmonie/6771682732"
         }, {
           "type": "amazon",
+          "name": "Amazon Music",
           "url": "https://music.amazon.fr/albums/B0H2FD8H3W"
         }, {
           "type": "deezer",
+          "name": "Deezer",
           "url": "https://www.deezer.com/album/987215951"
         }, {
           "type": "youtube",
+          "name": "YouTube",
           "url": "https://www.youtube.com/watch?v=hg2kVDKzNTg&list=PLp5D05IpZHwJcjJA41DqW0X8UInnSKWmh"
         }, {
           "type": "bandcamp",
+          "name": "Bandcamp",
           "url": "https://rich-art.bandcamp.com/album/vivre-en-harmonie"
         }
       ],
       "moreLinks": [
         {
           "type": "tidal",
+          "name": "Tidal",
           "url": "https://tidal.com/album/526516647"
         }, {
           "type": "genius",
+          "name": "Genius",
           "url": "https://genius.com/albums/Richart-fra/Vivre-en-harmonie"            
         }, {
           "type": "discogs",
+          "name": "Discogs",
           "url": "https://www.discogs.com/release/37634460"
         }, {
           "type": "musicbrainz",
+          "name": "Musicbrainz",
           "url": "https://musicbrainz.org/release/bb77a605-5241-4e33-8d31-39f321531098"
         }
       ],
       "tracks": [
         {
-          "title": "J'Ai Du Pain Sur La Planche",
+          "name": "J'Ai Du Pain Sur La Planche",
           "duration": "3:50",
           "composer": "Rich'Art",
           "author": "Rich'Art"
         }, {
-          "title": "Fanfan Se Marie",
+          "name": "Fanfan Se Marie",
           "duration": "4:44",
           "composer": "Rich'Art",
           "author": "Rich'Art"
         }, {
-          "title": "Excès De Tristesse",
+          "name": "Excès De Tristesse",
           "duration": "3:28",
           "composer": "Rich'Art",
           "author": "Rich'Art"
         }, {
-          "title": "Vivre En Harmonie",
+          "name": "Vivre En Harmonie",
           "duration": "4:37",
           "composer": "Rich'Art",
           "author": "Rich'Art"
         }, {
-          "title": "Après Un Long Voyage",
+          "name": "Après Un Long Voyage",
           "duration": "4:16",
           "composer": "Rich'Art",
           "author": "Rich'Art"
         }, {
-          "title": "Terre De Libertés",
+          "name": "Terre De Libertés",
           "duration": "4:17",
           "composer": "Rich'Art",
           "author": "Rich'Art"
         }, {
-          "title": "Le Soleil Brille Sur Nos Têtes",
+          "name": "Le Soleil Brille Sur Nos Têtes",
           "duration": "2:45",
           "composer": "Rich'Art",
           "author": "Rich'Art"
         }, {
-          "title": "Dans Le Cœur Du Monde",
+          "name": "Dans Le Cœur Du Monde",
           "duration": "5:03",
           "composer": "Rich'Art",
           "author": "Rich'Art"
         }, {
-          "title": "Dame Nature",
+          "name": "Dame Nature",
           "duration": "5:18",
           "composer": "Rich'Art",
           "author": "Rich'Art"
         }, {
-          "title": "L'Oiseau",
+          "name": "L'Oiseau",
           "duration": "4:35",
           "composer": "Rich'Art",
           "author": "Rich'Art"
         }, {
-          "title": "Si Ce Soir Tu T'Ennuies",
+          "name": "Si Ce Soir Tu T'Ennuies",
           "duration": "3:44",
           "composer": "Rich'Art",
           "author": "Rich'Art"
         }, {
-          "title": "Je Veux Chanter La France",
+          "name": "Je Veux Chanter La France",
           "duration": "2:44",
           "composer": "Rich'Art",
           "author": "Rich'Art"
         }
       ]
     }, {
-      "title": "Spiritualité",
+      "name": "Spiritualité",
       "artist": "Rich'Art",
-      "cover": "Spirit.webp",
-      "audio": "SpiritExtract.mp3",
+      "cover": {
+        "credit": "Joelle Terol",
+        "image": {
+          "formats": {
+            "medium": {
+              "url": "assets/img/releases/Spirit.webp"
+            }
+          }
+        }
+      },
+      "audio": {
+        "url": "assets/audio/SpiritExtract.mp3"
+      },
       "date": "2026-06-12",
       "duration": "58:06",
       "label": "Messe Basse Production",
@@ -1954,97 +2483,107 @@
       "links": [
         {
           "type": "spotify",
+          "name": "Spotify",
           "url": "https://open.spotify.com/album/0ZVdWXxta44Pgn9RVIbN1I"
         }, {
           "type": "apple",
+          "name": "Apple Music",
           "url": "https://music.apple.com/us/album/spiritualit%C3%A9/6775808889"
         }, {
           "type": "amazon",
+          "name": "Amazon Music",
           "url": "https://music.amazon.fr/albums/B0H3LD8NBJ"
         }, {
           "type": "deezer",
+          "name": "Deezer",
           "url": "https://www.deezer.com/album/995866491"
         }, {
           "type": "youtube",
+          "name": "YouTube",
           "url": "https://www.youtube.com/watch?v=StthjsqojGg&list=PLp5D05IpZHwKfzvW8lnxk0wDLG75ZspR7"
         }, {
           "type": "bandcamp",
+          "name": "Bandcamp",
           "url": "https://rich-art.bandcamp.com/album/spiritualit"
         }
       ],
       "moreLinks": [
         {
           "type": "tidal",
+          "name": "Tidal",
           "url": "https://tidal.com/album/529689607"            
         }, {
           "type": "genius",
+          "name": "Genius",
           "url": "https://genius.com/albums/Richart-fra/Spiritualite"            
         }, {
           "type": "discogs",
+          "name": "Discogs",
           "url": "https://www.discogs.com/release/37402530"            
         }, {
           "type": "musicbrainz",
+          "name": "Musicbrainz",
           "url": "https://musicbrainz.org/release/ee42dae1-9e0e-481b-bd1a-180112336fe7"            
         }
       ],
       "tracks": [
         {
-          "title": "Amour Et Compassion",
+          "name": "Amour Et Compassion",
           "duration": "5:46",
           "composer": "Rich'Art",
           "author": "Rich'Art"
         }, {
-          "title": "Méditation",
+          "name": "Méditation",
           "duration": "5:18",
           "composer": "Rich'Art",
           "author": "Rich'Art"
         }, {
-          "title": "Doucement",
+          "name": "Doucement",
           "duration": "6:11",
           "composer": "Rich'Art",
           "author": "Rich'Art"
         }, {
-          "title": "Boudhisme Tibétain",
+          "name": "Boudhisme Tibétain",
           "duration": "3:56",
           "composer": "Rich'Art",
           "author": "Rich'Art"
         }, {
-          "title": "Quiétude De L'Esprit",
+          "name": "Quiétude De L'Esprit",
           "duration": "5:07",
           "composer": "Rich'Art",
           "author": "Rich'Art"
         }, {
-          "title": "Prière Pour La Paix",
+          "name": "Prière Pour La Paix",
           "duration": "5:50",
           "composer": "Rich'Art",
           "author": "Rich'Art"
         }, {
-          "title": "Étrange",
+          "name": "Étrange",
           "duration": "4:55",
           "composer": "Rich'Art",
           "author": "Rich'Art"
         }, {
-          "title": "Où Est Le Chemin De La Paix?",
+          "name": "Où Est Le Chemin De La Paix?",
           "duration": "3:33",
           "composer": "Rich'Art",
           "author": "Rich'Art"
         }, {
-          "title": "Présence",
+          "name": "Présence",
           "duration": "4:29",
           "composer": "Rich'Art",
           "author": "Rich'Art"
         }, {
-          "title": "La Joie S'Éveille",
+          "name": "La Joie S'Éveille",
           "duration": "4:56",
           "composer": "Rich'Art",
           "author": "Rich'Art"
         }, {
-          "title": "Frère",
+          "name": "Frère",
           "duration": "4:12",
           "composer": "Rich'Art",
           "author": "Rich'Art"
         }, {
-          "title": "Considération",
+          "name": "Considération",
           "duration": "3:47",
           "composer": "Rich'Art",
           "author": "Rich'Art"

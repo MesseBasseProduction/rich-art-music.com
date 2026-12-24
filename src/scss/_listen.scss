@@ -41,7 +41,6 @@ section.track-playback {
     }
 
     .previous-release {
-      box-shadow: inset 5.5rem 0 2rem var(--color-bg-a5);
       justify-content: flex-end;
       left: 0;
       padding-right: 3rem;
@@ -50,12 +49,11 @@ section.track-playback {
       &:active,
       &:focus,
       &:hover {
-        box-shadow: inset 5.5rem 0 2rem var(--color-bg-a1);
+        box-shadow: inset 5.5rem 0 2rem var(--color-bg-a5);
       }
     }
 
     .next-release {
-      box-shadow: inset -5.5rem 0 2rem var(--color-bg-a5);
       justify-content: flex-start;
       padding-left: 3rem;
       right: 0;
@@ -64,7 +62,7 @@ section.track-playback {
       &:active,
       &:focus,
       &:hover {
-        box-shadow: inset -5.5rem 0 2rem var(--color-bg-a1);
+        box-shadow: inset -5.5rem 0 2rem var(--color-bg-a5);
       }
     }
 
