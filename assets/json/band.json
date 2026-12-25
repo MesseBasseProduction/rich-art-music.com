@@ -75,6 +75,81 @@
   ],
   "releases": [
     {
+      "name": "Musique Pour Mes Parents",
+      "artist": "Rich'Art",
+      "cover": {
+        "credit": "Richard Braun",
+        "image": {
+          "formats": {
+            "medium": {
+              "url": "assets/img/releases/Musique.webp"
+            }
+          }
+        }
+      },
+      "audio": {
+        "url": "assets/audio/MusiqueExtract.mp3"
+      },
+      "date": "2026-12-25",
+      "duration": "02:48",
+      "label": "Messe Basse Production",
+      "labelLink": "https://messe-basse-production.com/",
+      "showOnMainPage": true,
+      "links": [
+        {
+          "type": "spotify",
+          "name": "Spotify",
+          "url": "https://open.spotify.com/album/2HGDbZTn6Y0iPUmvZswvub"
+        }, {
+          "type": "apple",
+          "name": "Apple Music",
+          "url": "https://music.apple.com/fr/album/musique-pour-mes-parents-single/6842965175"
+        }, {
+          "type": "amazon",
+          "name": "Amazon Music",
+          "url": "https://music.amazon.fr/albums/B0HTRJ45JK"
+        }, {
+          "type": "deezer",
+          "name": "Deezer",
+          "url": "https://www.deezer.com/us/album/1161810812"
+        }, {
+          "type": "youtube",
+          "name": "YouTube",
+          "url": "https://www.youtube.com/watch?v=CATl5bLp5-A"
+        }, {
+          "type": "bandcamp",
+          "name": "Bandcamp",
+          "url": "https://rich-art.bandcamp.com/album/musique-pour-mes-parents"
+        }
+      ],
+      "moreLinks": [
+        {
+          "type": "tidal",
+          "name": "Tidal",
+          "url": "https://tidal.com/album/musique-pour-mes-parents/584800920"
+        }, {
+          "type": "genius",
+          "name": "Genius",
+          "url": ""
+        }, {
+          "type": "discogs",
+          "name": "Discogs",
+          "url": "https://www.discogs.com/release/39531755"
+        }, {
+          "type": "musicbrainz",
+          "name": "Musicbrainz",
+          "url": ""
+        }
+      ],
+      "tracks": [
+        {
+          "name": "Musique Pour Mes Parents",
+          "duration": "2:48",
+          "composer": "Rich'Art",
+          "author": ""
+        }
+      ]
+    }, {
       "name": "Space Road",
       "artist": "Rich'Art",
       "cover": {
